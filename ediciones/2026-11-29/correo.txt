@@ -77,9 +77,6 @@ LIFEHACKS
 · La estafa de las reseñas en Mercado Libre — Un hilo que desarma cómo funcionan las reseñas infladas en la plataforma y qué señales conviene mirar antes de comprar.
   el hilo en r/chile: https://old.reddit.com/r/chile/comments/1y6hps1/la_estafa_de_las_reseñas_mercado_libre/
   compartido por ivm
-· Vans con 20% de descuento adicional — En Vans.cl hay descuentos y el código CAMIBLACK20 suma un 20% adicional.
-  Vans.cl: https://www.vans.cl
-  compartido por codeagainst
 
 COMUNIDAD
 · Un sitio personal reconstruido con Gleam — El resultado de rehacer un sitio propio con Gleam quedó tan bien que terminó compartido en el canal.
@@ -124,6 +121,6 @@ La semana cerró con 177 pegas nuevas publicadas en pegas.devschile.cl: 41 decla
 
 Nos leemos la próxima semana.
 
-Proyecto devsChile: ShowCase
-El portafolio de proyectos personales y emprendimientos de la comunidad: apps, sitios, juegos y experimentos. Date una vuelta y súmate con el tuyo.
-  https://showcase.devschile.cl/
+Proyecto destacado de la comunidad: Feriados Chile
+Una API pública y gratuita con los feriados de Chile de 2026 a 2033 en JSON: irrenunciables, civiles y religiosos, con los traslados que fija la ley ya aplicados. Sin API key y con CORS abierto para consultarla desde el navegador.
+  https://feriados.devschile.cl/

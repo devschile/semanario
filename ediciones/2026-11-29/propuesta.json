@@ -246,17 +246,6 @@
               "url": "https://old.reddit.com/r/chile/comments/1y6hps1/la_estafa_de_las_reseñas_mercado_libre/"
             }
           ]
-        },
-        {
-          "titulo": "Vans con 20% de descuento adicional",
-          "descripcion": "En **Vans.cl** hay descuentos y el código `CAMIBLACK20` suma un **20% adicional**.",
-          "por": "codeagainst",
-          "links": [
-            {
-              "texto": "Vans.cl",
-              "url": "https://www.vans.cl"
-            }
-          ]
         }
       ]
     },
@@ -389,11 +378,11 @@
   "cierre": {
     "texto": "Nos leemos la próxima semana.",
     "proyecto": {
-      "etiqueta": "Proyecto devsChile",
-      "titulo": "ShowCase",
-      "descripcion": "El portafolio de **proyectos personales y emprendimientos** de la comunidad: apps, sitios, juegos y experimentos. Date una vuelta y súmate con el tuyo.",
-      "url": "https://showcase.devschile.cl/",
-      "cta": "Ver proyectos →"
+      "etiqueta": "Proyecto destacado de la comunidad",
+      "titulo": "Feriados Chile",
+      "descripcion": "Una **API pública y gratuita** con los feriados de Chile de **2026 a 2033** en JSON: irrenunciables, civiles y religiosos, con los traslados que fija la ley ya aplicados. Sin API key y con **CORS abierto** para consultarla desde el navegador.",
+      "url": "https://feriados.devschile.cl/",
+      "cta": "Ver feriados →"
     }
   }
 }

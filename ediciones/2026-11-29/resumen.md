@@ -9,7 +9,7 @@
 
 El board de **NVIDIA** reinstaló a **Jensen Huang** como presidente, CEO y director, y la acción rebotó. En #ai, **pequalnp.com** puso a una flota de agentes a intentar resolver **P vs NP** en vivo, con cada intento y cada callejón sin salida a la vista. En #juegos, **Hollowtide**, un MMORPG personal hecho en **Unreal Engine 5** con la web en Svelte, se llevó la conversación de la semana: la demo jugable llega en dos semanas. En seguridad, **1Password** reconoció un incidente en sus sistemas de backend —según la empresa, sin acceso a las bóvedas— y un escaneo de 3,2 millones de repositorios encontró **cinco modelos GGUF maliciosos** en Hugging Face. Y las pegas siguen: **177 nuevas** esta semana.
 
-**33 links · 9 temas · 177 pegas nuevas**
+**32 links · 9 temas · 177 pegas nuevas**
 
 ## Lo más comentado
 
@@ -52,7 +52,6 @@ El board de **NVIDIA** reinstaló a **Jensen Huang** como presidente, CEO y dire
 
 - **[Discos de 18 TB por el millón de pesos](https://www.solotodo.cl/products/253254-western-digital-red-pro-18-tb-wd181kfgx)** — Los **WD Red Pro de 18 TB** están por el millón y la tendencia sigue al alza. Para quien estaba esperando que bajaran. · compartido por `asilva`
 - **[La estafa de las reseñas en Mercado Libre](https://old.reddit.com/r/chile/comments/1y6hps1/la_estafa_de_las_reseñas_mercado_libre/)** — Un hilo que desarma cómo funcionan las **reseñas infladas** en la plataforma y qué señales conviene mirar antes de comprar. · compartido por `ivm`
-- **[Vans con 20% de descuento adicional](https://www.vans.cl)** — En **Vans.cl** hay descuentos y el código `CAMIBLACK20` suma un **20% adicional**. · compartido por `codeagainst`
 
 ## Comunidad
 
@@ -89,4 +88,4 @@ La semana cerró con **177 pegas nuevas** publicadas en pegas.devschile.cl: **41
 
 > Nos leemos la próxima semana.
 
-**Proyecto devsChile — ShowCase:** El portafolio de **proyectos personales y emprendimientos** de la comunidad: apps, sitios, juegos y experimentos. Date una vuelta y súmate con el tuyo. · [Ver proyectos →](https://showcase.devschile.cl/)
+**Proyecto destacado de la comunidad — Feriados Chile:** Una **API pública y gratuita** con los feriados de Chile de **2026 a 2033** en JSON: irrenunciables, civiles y religiosos, con los traslados que fija la ley ya aplicados. Sin API key y con **CORS abierto** para consultarla desde el navegador. · [Ver feriados →](https://feriados.devschile.cl/)
