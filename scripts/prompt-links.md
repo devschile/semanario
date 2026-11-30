@@ -1,8 +1,9 @@
 # Prompt para el bot: tags del buscador de links
 
-Paso extra al cerrar cada edición, **después** de escribir `resumen.md` y
-generar `newsletter.html`, y **antes** del push a `main`. Alimenta el buscador
-"Buscar en ediciones anteriores" de semanario.devschile.cl.
+Paso extra al cerrar cada edición, **después** de escribir `propuesta.json`,
+regenerar `resumen.md` con `generar_resumen.mjs` y generar `newsletter.html`, y
+**antes** del push a `main`. Alimenta el buscador "Buscar en ediciones anteriores"
+de semanario.devschile.cl.
 
 ---
 

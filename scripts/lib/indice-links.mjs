@@ -46,11 +46,12 @@ function recortar(texto) {
 }
 
 /**
- * Separa el resumen en bloques (cada viñeta o párrafo) con el canal al que
- * pertenecen. Los comentarios HTML (metadata SEMANARIO_*) se descartan: traen
- * URLs de imágenes y banners, no links compartidos por la comunidad.
+ * Separa el resumen v1 (secciones por canal bajo «Links de la semana») en
+ * bloques (cada viñeta o párrafo) con el canal al que pertenecen. Los
+ * comentarios HTML (metadata SEMANARIO_*) se descartan: traen URLs de imágenes
+ * y banners, no links compartidos por la comunidad.
  */
-function bloques(md) {
+function bloquesV1(md) {
   const lineas = md.replace(/<!--[\s\S]*?-->/g, '').split('\n');
   const salida = [];
   let seccion = '';
@@ -94,6 +95,49 @@ function bloques(md) {
 }
 
 /**
+ * Separa el resumen v2 (formato del correo leaderboard: hero, lo más comentado,
+ * secciones por tema, compactos, pegas y cierre) en bloques de viñeta. Solo las
+ * viñetas aportan links al buscador; el hero y el cierre quedan fuera, y las
+ * pegas se etiquetan como #trabajos para mantener el filtro histórico.
+ */
+function bloquesV2(md) {
+  const lineas = md.replace(/<!--[\s\S]*?-->/g, '').split('\n');
+  const salida = [];
+  let canal = null;
+  let actual = null;
+
+  const cerrar = () => {
+    if (actual && canal) salida.push({ canal, texto: actual.join(' ') });
+    actual = null;
+  };
+
+  for (const linea of lineas) {
+    const h2 = linea.match(/^## (.+)$/);
+    if (h2) {
+      cerrar();
+      const titulo = h2[1].trim();
+      const clave = titulo.toLowerCase();
+      if (clave === 'la semana' || clave === 'cierre') canal = null;
+      else if (clave === 'pegas de la semana') canal = '#trabajos';
+      else canal = titulo;
+      continue;
+    }
+    if (/^- /.test(linea)) {
+      cerrar();
+      actual = [linea.slice(2)];
+    } else if (/^\s{2,}- /.test(linea)) {
+      if (actual) actual.push(`· ${linea.trim().slice(2)}`);
+    } else if (!linea.trim() || /^(---|#\s)/.test(linea)) {
+      cerrar();
+    } else if (actual) {
+      actual.push(linea.trim());
+    }
+  }
+  cerrar();
+  return salida;
+}
+
+/**
  * Extrae los links de un resumen.md. Un link repetido en la misma edición
  * aparece una sola vez (gana la primera mención).
  */
@@ -101,7 +145,12 @@ export function extraerLinks(md) {
   const vistos = new Set();
   const links = [];
 
-  for (const { canal, texto } of bloques(md)) {
+  // Los resúmenes nuevos usan el formato v2 del correo (secciones por tema, sin
+  // «Links de la semana»); las ediciones anteriores conservan el parser v1.
+  const esV2 = /^## La semana\s*$/m.test(md) && !/^## Links de la semana\s*$/m.test(md);
+  const bloquesMd = esV2 ? bloquesV2(md) : bloquesV1(md);
+
+  for (const { canal, texto } of bloquesMd) {
     const contexto = recortar(textoPlano(texto));
     for (const [, titulo, href] of texto.matchAll(/\[([^\]]+)\]\(([^)\s]+)\)/g)) {
       const url = urlSegura(href);

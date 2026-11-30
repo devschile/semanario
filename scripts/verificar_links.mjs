@@ -95,7 +95,7 @@ export function extraerUrlsTexto(md) {
   const urls = new Set();
   for (const [, href] of md.matchAll(/\[[^\]]+\]\(([^)\s]+)\)/g)) urls.add(href);
   for (const [suelta] of md.matchAll(/https?:\/\/[^\s<>"'`]+/g)) {
-    urls.add(suelta.replace(/[.,;:]+$/, '').replace(/\)+$/, ''));
+    urls.add(suelta.replace(/[.,;:]+$/, '').replace(/[)*]+$/, ''));
   }
   return [...urls];
 }

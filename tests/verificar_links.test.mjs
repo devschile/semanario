@@ -60,6 +60,7 @@ test('recolectarUrls junta resumen.md y propuesta.json sin duplicados', async ()
   const dir = await mkdtemp(path.join(tmpdir(), 'semanario-links-'));
   await writeFile(path.join(dir, 'resumen.md'), [
     '- [Uno](https://ejemplo.cl/uno/) y [Dos](https://ejemplo.cl/dos)',
+    '- **[Tres con negrita](https://ejemplo.cl/negrita)** — descripción con **énfasis**.',
     '',
   ].join('\n'));
   await writeFile(path.join(dir, 'propuesta.json'), JSON.stringify({
@@ -72,7 +73,8 @@ test('recolectarUrls junta resumen.md y propuesta.json sin duplicados', async ()
   assert.equal(normalizadas.length, new Set(normalizadas).size);
   assert.deepEqual(
     normalizadas.sort(),
-    ['https://ejemplo.cl/dos', 'https://ejemplo.cl/tres', 'https://ejemplo.cl/uno'].sort(),
+    ['https://ejemplo.cl/negrita', 'https://ejemplo.cl/dos', 'https://ejemplo.cl/tres', 'https://ejemplo.cl/uno'].sort(),
   );
+  assert.ok(urls.every((u) => !/[*)]$/.test(u.url)), 'las URLs no arrastran marcas de markdown');
   assert.ok(urls.some((u) => u.origen === 'propuesta.json'));
 });

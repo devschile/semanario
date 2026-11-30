@@ -78,6 +78,74 @@ test('extrae links por canal, sin duplicados, metadata ni URLs peligrosas', () =
   assert.equal(links.find((l) => l.url.includes('zen')).canal, 'Actividad');
 });
 
+test('extrae links del resumen v2 (formato del correo) por tema', () => {
+  const RESUMEN_V2 = `# Semanario devsChile — semana del 23 al 29 de noviembre de 2026
+
+<!-- Generado por scripts/generar_resumen.mjs desde propuesta.json. -->
+
+## La semana
+
+**Un titular de la semana**
+
+Una bajada con un [link de contexto](https://contexto.example/) que no debe indexarse.
+
+**33 links · 9 temas · 177 pegas nuevas**
+
+## Lo más comentado
+
+- **[Hollowtide](https://hollowtide.world/)** — Un MMORPG. · compartido por \`mgodoyr\`
+
+## IA y agentes
+
+- **[Fly.io volvió al plan gratuito](https://fly.io/changelog/)** — Free tier de vuelta. · compartido por \`rherera\`
+  - [el aviso de 1Password](https://1password.com/blog/incidente)
+
+## Juegos
+
+- **[PortWatch VI](https://portwatch-vi.xyz/)** — Un tracker. · compartido por \`gmq\`
+- **[Hollowtide otra vez](https://hollowtide.world/)** — Repetido, no debe duplicarse.
+
+## También sonaron
+
+- [CSS Zen Garden](https://csszengarden.com/)
+
+## Pegas de la semana
+
+Texto con [pegas.devschile.cl](https://pegas.devschile.cl).
+
+- **[Checkr](https://example.com/pega)** · Checkr · Chile · USD 1/mes
+
+## Cierre
+
+> Nos leemos la próxima semana.
+
+**Proyecto devsChile — ShowCase:** [ShowCase](https://showcase.devschile.cl/)
+`;
+
+  const links = extraerLinks(RESUMEN_V2);
+
+  assert.deepEqual(links.map((l) => l.url), [
+    'https://hollowtide.world/',
+    'https://fly.io/changelog/',
+    'https://1password.com/blog/incidente',
+    'https://portwatch-vi.xyz/',
+    'https://csszengarden.com/',
+    'https://example.com/pega',
+  ]);
+  assert.deepEqual(links.map((l) => l.canal), [
+    'Lo más comentado',
+    'IA y agentes',
+    'IA y agentes',
+    'Juegos',
+    'También sonaron',
+    '#trabajos',
+  ]);
+  assert.ok(!links.some((l) => l.url.includes('contexto')), 'el hero no se indexa');
+  assert.ok(!links.some((l) => l.url.includes('showcase')), 'el cierre no se indexa');
+  assert.ok(!links.some((l) => l.url.includes('pegas.devschile')), 'el link de la intro de pegas no se indexa');
+  assert.equal(links.find((l) => l.url.includes('fly.io')).contexto, 'Fly.io volvió al plan gratuito — Free tier de vuelta. · compartido por rherera · el aviso de 1Password');
+});
+
 test('urlSegura solo deja pasar http(s)', () => {
   assert.equal(urlSegura('https://example.com'), 'https://example.com/');
   assert.equal(urlSegura('javascript:alert(1)'), null);
