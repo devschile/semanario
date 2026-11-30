@@ -1,0 +1,361 @@
+{
+  "edicion": "2026-11-29",
+  "links": [
+    {
+      "url": "https://hollowtide.world/",
+      "titulo": "Hollowtide · Chronicle I: The Landing",
+      "canal": "Lo más comentado",
+      "contexto": "Hollowtide · Chronicle I: The Landing — Un MMORPG personal hecho en Unreal Engine 5, con la web en Svelte y una galería de arte conceptual. La demo jugable llega en dos semanas; por ahora se puede leer y escuchar la música. · compartido por mgodoyr",
+      "tags": [
+        "juegos",
+        "devschile"
+      ]
+    },
+    {
+      "url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director",
+      "titulo": "NVIDIA reincorporó a Jensen Huang al board",
+      "canal": "Lo más comentado",
+      "contexto": "NVIDIA reincorporó a Jensen Huang al board — El directorio lo reinstaló como presidente, CEO y director, y las acciones rebotaron tras una salida que tuvo a inversionistas amenazando con irse. · compartido por electricmonk",
+      "tags": [
+        "ia",
+        "noticias",
+        "finanzas"
+      ]
+    },
+    {
+      "url": "https://pequalnp.com/",
+      "titulo": "pequalnp.com",
+      "canal": "Lo más comentado",
+      "contexto": "pequalnp.com — Un livestream de flotas de agentes de IA intentando resolver P vs NP en público: cada intento, cada callejón sin salida y cada pista, a la vista. · compartido por carlo",
+      "tags": [
+        "ia",
+        "agentes"
+      ]
+    },
+    {
+      "url": "https://designed-to-scale.vercel.app/",
+      "titulo": "Designed to Scale",
+      "canal": "Lo más comentado",
+      "contexto": "Designed to Scale — Un curso interactivo de system design con diagramas animados: balanceo de carga, caché, sharding, consenso y colas. 40 lecciones, paso a paso. · compartido por camilorivera86",
+      "tags": [
+        "aprendizaje",
+        "infra",
+        "backend"
+      ]
+    },
+    {
+      "url": "https://claude.com/resources/articles/introducing-claude-ship",
+      "titulo": "Claude Ship",
+      "canal": "Lo más comentado",
+      "contexto": "Claude Ship — La función con la que Claude revisa pull requests, los corrige y aprueba los que la política del equipo permita. · compartido por arveja",
+      "tags": [
+        "ia",
+        "agentes",
+        "herramientas"
+      ]
+    },
+    {
+      "url": "https://fly.io/changelog/introducing-the-free-plan/?utm_campaign=November+Launches&utm_content=November+Launches&utm_medium=email_action&utm_source=customer.io",
+      "titulo": "Fly.io volvió al plan gratuito y 1Password avisó de un incidente",
+      "canal": "IA y agentes",
+      "contexto": "Fly.io volvió al plan gratuito y 1Password avisó de un incidente — Fly.io recuperó su free tier con US$5 de uso al mes después de haberlo cerrado, y 1Password reconoció un incidente en sus sistemas de backend: según la empresa, las bóvedas de clientes no fueron accedidas. · compartido por rherera · el aviso de 1Passwo…",
+      "tags": [
+        "infra",
+        "herramientas",
+        "noticias"
+      ]
+    },
+    {
+      "url": "https://1password.com/blog/update-on-nov-2026-security-incident",
+      "titulo": "el aviso de 1Password",
+      "canal": "IA y agentes",
+      "contexto": "Fly.io volvió al plan gratuito y 1Password avisó de un incidente — Fly.io recuperó su free tier con US$5 de uso al mes después de haberlo cerrado, y 1Password reconoció un incidente en sus sistemas de backend: según la empresa, las bóvedas de clientes no fueron accedidas. · compartido por rherera · el aviso de 1Passwo…",
+      "tags": [
+        "seguridad",
+        "noticias"
+      ]
+    },
+    {
+      "url": "https://z.ai/blog/glm-5.4",
+      "titulo": "GLM-5.4, lo nuevo de Z.ai",
+      "canal": "IA y agentes",
+      "contexto": "GLM-5.4, lo nuevo de Z.ai — La nueva versión del modelo de Z.ai llegó al canal y se sumó a la lista de opciones para probar agentes. · compartido por hector",
+      "tags": [
+        "ia",
+        "noticias"
+      ]
+    },
+    {
+      "url": "https://www.anthropic.com/research/migrating-api-to-rust",
+      "titulo": "La Messages API de Anthropic migró a Rust",
+      "canal": "IA y agentes",
+      "contexto": "La Messages API de Anthropic migró a Rust — Los equipos de agentes de Claude compararon la implementación antigua con una nueva en Rust y cazaron las diferencias entre una y otra. · compartido por ecastillo",
+      "tags": [
+        "ia",
+        "lenguajes",
+        "backend"
+      ]
+    },
+    {
+      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+      "titulo": "Modelos GGUF con malware en Hugging Face",
+      "canal": "IA y agentes",
+      "contexto": "Modelos GGUF con malware en Hugging Face — Un escaneo de 3,2 millones de repositorios encontró cinco modelos maliciosos descargados más de 2.400 veces. Buen recordatorio para revisar de dónde baja el modelo. · compartido por janogonzalez",
+      "tags": [
+        "seguridad",
+        "ia"
+      ]
+    },
+    {
+      "url": "https://github.com/wquguru/cicada",
+      "titulo": "Cicada: subtítulos en vivo y notas de reuniones",
+      "canal": "IA y agentes",
+      "contexto": "Cicada: subtítulos en vivo y notas de reuniones — Subtítulos en vivo, interpretación simultánea y notas de reuniones, open source para Mac, Windows, Linux y Android. · compartido por n.i.c.e.",
+      "tags": [
+        "herramientas",
+        "open-source",
+        "ia"
+      ]
+    },
+    {
+      "url": "https://tabernet.es/",
+      "titulo": "tabernetes: Kubernetes con pestañas del navegador",
+      "canal": "Desarrollo",
+      "contexto": "tabernetes: Kubernetes con pestañas del navegador — Un cluster de Kubernetes cuyos nodos son pestañas del navegador. Como suena. · compartido por janogonzalez",
+      "tags": [
+        "infra",
+        "herramientas"
+      ]
+    },
+    {
+      "url": "https://soap-film-ui.vercel.app/gallery/",
+      "titulo": "Tres UI libs de un solo archivo",
+      "canal": "Frontend",
+      "contexto": "Tres UI libs de un solo archivo — Soap Film UI (ocho controles de película de jabón), Cockpit UI (once controles de cabina de mecha de los 90) y Aura Clash UI (doce controles con efectos de pelea de anime en WebGL2). Todas de un solo archivo y sin dependencias. · compartido por camilorivera86 · Cockpit UI · Aura Clash…",
+      "tags": [
+        "frontend",
+        "diseno"
+      ]
+    },
+    {
+      "url": "https://cockpit-ui-kit.vercel.app/gallery/",
+      "titulo": "Cockpit UI",
+      "canal": "Frontend",
+      "contexto": "Tres UI libs de un solo archivo — Soap Film UI (ocho controles de película de jabón), Cockpit UI (once controles de cabina de mecha de los 90) y Aura Clash UI (doce controles con efectos de pelea de anime en WebGL2). Todas de un solo archivo y sin dependencias. · compartido por camilorivera86 · Cockpit UI · Aura Clash…",
+      "tags": [
+        "frontend",
+        "diseno"
+      ]
+    },
+    {
+      "url": "https://aura-clash-ui.vercel.app/gallery/",
+      "titulo": "Aura Clash UI",
+      "canal": "Frontend",
+      "contexto": "Tres UI libs de un solo archivo — Soap Film UI (ocho controles de película de jabón), Cockpit UI (once controles de cabina de mecha de los 90) y Aura Clash UI (doce controles con efectos de pelea de anime en WebGL2). Todas de un solo archivo y sin dependencias. · compartido por camilorivera86 · Cockpit UI · Aura Clash…",
+      "tags": [
+        "frontend",
+        "diseno"
+      ]
+    },
+    {
+      "url": "https://survey.devographics.com/es-ES/survey/state-of-js/2026",
+      "titulo": "State of JavaScript 2026",
+      "canal": "Frontend",
+      "contexto": "State of JavaScript 2026 — La encuesta anual está abierta: sirve para retratar qué se usa de verdad en el ecosistema JS. · compartido por yixlo",
+      "tags": [
+        "frontend",
+        "lenguajes"
+      ]
+    },
+    {
+      "url": "https://github.com/teaserlua/nsmbw-web-port",
+      "titulo": "New Super Mario Bros. Wii en el navegador",
+      "canal": "Juegos",
+      "contexto": "New Super Mario Bros. Wii en el navegador — Un port que, según quien lo probó, anda terrible bien. · compartido por raul",
+      "tags": [
+        "juegos",
+        "retro",
+        "open-source"
+      ]
+    },
+    {
+      "url": "https://portwatch-vi.xyz/",
+      "titulo": "PortWatch VI",
+      "canal": "Juegos",
+      "contexto": "PortWatch VI — Un tracker en vivo de los intentos comunitarios por llevar GTA VI a PC. · compartido por gmq",
+      "tags": [
+        "juegos"
+      ]
+    },
+    {
+      "url": "https://www.nintendo.com/es-cl/store/products/hogwarts-legacy-plus-harry-potter-quidditch-champions-deluxe-editions-bundle-switch/",
+      "titulo": "Hogwarts Legacy + Quidditch Champions para Switch",
+      "canal": "Juegos",
+      "contexto": "Hogwarts Legacy + Quidditch Champions para Switch — El bundle para Switch quedó a $5.899 en la eShop. · compartido por jorgemedinaleigh",
+      "tags": [
+        "juegos",
+        "compras"
+      ]
+    },
+    {
+      "url": "https://bridgething.com/install/#stable",
+      "titulo": "BridgeThing: revivir el Spotify Car Thing",
+      "canal": "Hardware y DIY",
+      "contexto": "BridgeThing: revivir el Spotify Car Thing — Para flashear el Car Thing y usarlo con app de iOS, Android o escritorio. Incluye los datos para comprar un ESP32 sin morir en el intento. · compartido por l3cat70",
+      "tags": [
+        "hardware",
+        "herramientas"
+      ]
+    },
+    {
+      "url": "https://www.solotodo.cl/products/253254-western-digital-red-pro-18-tb-wd181kfgx",
+      "titulo": "Discos de 18 TB por el millón de pesos",
+      "canal": "Lifehacks",
+      "contexto": "Discos de 18 TB por el millón de pesos — Los WD Red Pro de 18 TB están por el millón y la tendencia sigue al alza. Para quien estaba esperando que bajaran. · compartido por asilva",
+      "tags": [
+        "hardware",
+        "compras",
+        "chile"
+      ]
+    },
+    {
+      "url": "https://old.reddit.com/r/chile/comments/1y6hps1/la_estafa_de_las_rese%C3%B1as_mercado_libre/",
+      "titulo": "La estafa de las reseñas en Mercado Libre",
+      "canal": "Lifehacks",
+      "contexto": "La estafa de las reseñas en Mercado Libre — Un hilo que desarma cómo funcionan las reseñas infladas en la plataforma y qué señales conviene mirar antes de comprar. · compartido por ivm",
+      "tags": [
+        "compras",
+        "chile"
+      ]
+    },
+    {
+      "url": "https://www.vans.cl/",
+      "titulo": "Vans con 20% de descuento adicional",
+      "canal": "Lifehacks",
+      "contexto": "Vans con 20% de descuento adicional — En Vans.cl hay descuentos y el código CAMIBLACK20 suma un 20% adicional. · compartido por codeagainst",
+      "tags": [
+        "compras",
+        "chile"
+      ]
+    },
+    {
+      "url": "https://ninjas.cl/",
+      "titulo": "Un sitio personal reconstruido con Gleam",
+      "canal": "Comunidad",
+      "contexto": "Un sitio personal reconstruido con Gleam — El resultado de rehacer un sitio propio con Gleam quedó tan bien que terminó compartido en el canal. · compartido por camilo",
+      "tags": [
+        "devschile",
+        "lenguajes"
+      ]
+    },
+    {
+      "url": "https://play.google.com/store/apps/details?id=cl.devschile.soy",
+      "titulo": "Soy devsChile pide actualización en Android",
+      "canal": "Comunidad",
+      "contexto": "Soy devsChile pide actualización en Android — La app de la comunidad tiene una actualización pendiente en Android; quien pueda, a actualizar. · compartido por hector",
+      "tags": [
+        "devschile",
+        "mobile"
+      ]
+    },
+    {
+      "url": "https://tally.so/r/ArB97e",
+      "titulo": "Encuesta anónima sobre IA en las empresas",
+      "canal": "Comunidad",
+      "contexto": "Encuesta anónima sobre IA en las empresas — Una encuesta de un minuto y anónima sobre cómo las empresas están impulsando el uso de IA entre sus equipos. · compartido por jorgeepunan",
+      "tags": [
+        "ia",
+        "carrera"
+      ]
+    },
+    {
+      "url": "https://totallynotradio.netlify.app/",
+      "titulo": "DJ sets al azar, sin algoritmo",
+      "canal": "Música y cultura",
+      "contexto": "DJ sets al azar, sin algoritmo — Totally Not Radio y The Cat Rave son dos formas de escuchar sets al azar: una radio y un selector, sin recomendaciones de por medio. · compartido por livercake · The Cat Rave",
+      "tags": [
+        "musica"
+      ]
+    },
+    {
+      "url": "https://thecatrave.com/selector",
+      "titulo": "The Cat Rave",
+      "canal": "Música y cultura",
+      "contexto": "DJ sets al azar, sin algoritmo — Totally Not Radio y The Cat Rave son dos formas de escuchar sets al azar: una radio y un selector, sin recomendaciones de por medio. · compartido por livercake · The Cat Rave",
+      "tags": [
+        "musica"
+      ]
+    },
+    {
+      "url": "https://www.typographicposters.com/",
+      "titulo": "typo/graphic posters",
+      "canal": "Música y cultura",
+      "contexto": "typo/graphic posters — Un archivo de afiches tipográficos y gráficos que existe desde 2008 y sigue sumando piezas. · compartido por ditt0",
+      "tags": [
+        "diseno"
+      ]
+    },
+    {
+      "url": "https://es.investing.com/news/stock-market-news/sp-pone-a-nvidia-en-creditwatch-por-preocupaciones-de-gobernanza-3944193",
+      "titulo": "El dólar sobre los $1.030 y NVIDIA en creditwatch",
+      "canal": "Dinero y mercados",
+      "contexto": "El dólar sobre los $1.030 y NVIDIA en creditwatch — El dólar se instaló sobre los $1.030 y S&P puso a NVIDIA en creditwatch por preocupaciones de gobernanza. · compartido por jaime",
+      "tags": [
+        "finanzas",
+        "ia",
+        "noticias"
+      ]
+    },
+    {
+      "url": "https://byte-sized-algorithms.vercel.app/#/big-o/1",
+      "titulo": "Byte-Sized Algorithms: algoritmos con diagramas animados",
+      "canal": "También sonaron",
+      "contexto": "Byte-Sized Algorithms: algoritmos con diagramas animados",
+      "tags": [
+        "aprendizaje",
+        "lenguajes"
+      ]
+    },
+    {
+      "url": "https://csszengarden.com/",
+      "titulo": "CSS Zen Garden sigue online",
+      "canal": "También sonaron",
+      "contexto": "CSS Zen Garden sigue online",
+      "tags": [
+        "frontend",
+        "retro",
+        "diseno"
+      ]
+    },
+    {
+      "url": "https://us.store.bambulab.com/products/s1",
+      "titulo": "Bambu Lab S1, la impresora 3D que dio ganas de justificar el gasto",
+      "canal": "También sonaron",
+      "contexto": "Bambu Lab S1, la impresora 3D que dio ganas de justificar el gasto",
+      "tags": [
+        "hardware",
+        "compras"
+      ]
+    },
+    {
+      "url": "https://www.getonbrd.com/jobs/engineering-manager-data-acquisition-livecheck-checkr-santiago",
+      "titulo": "Engineering Manager, Data Acquisition Livecheck",
+      "canal": "#trabajos",
+      "contexto": "Engineering Manager, Data Acquisition Livecheck · Checkr · Chile · USD 6.700–8.000/mes",
+      "tags": [
+        "pegas",
+        "carrera"
+      ]
+    },
+    {
+      "url": "https://www.getonbrd.com/jobs/lead-voip-engineer-asterisk-vicidial-ringvex-llc-remote",
+      "titulo": "Lead VoIP Engineer (Asterisk, Vicidial)",
+      "canal": "#trabajos",
+      "contexto": "Lead VoIP Engineer (Asterisk, Vicidial) · RingVex · remoto · USD 5.000–7.000/mes",
+      "tags": [
+        "pegas",
+        "infra"
+      ]
+    }
+  ]
+}

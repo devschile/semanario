@@ -1,0 +1,399 @@
+{
+  "hero": {
+    "titulo": "Jensen Huang volvió a NVIDIA, los agentes atacaron P vs NP y Hollowtide se llevó el hilo de la semana",
+    "bajada": [
+      "El board de **NVIDIA** reinstaló a **Jensen Huang** como presidente, CEO y director, y la acción rebotó. En #ai, **pequalnp.com** puso a una flota de agentes a intentar resolver **P vs NP** en vivo, con cada intento y cada callejón sin salida a la vista. En #juegos, **Hollowtide**, un MMORPG personal hecho en **Unreal Engine 5** con la web en Svelte, se llevó la conversación de la semana: la demo jugable llega en dos semanas. En seguridad, **1Password** reconoció un incidente en sus sistemas de backend —según la empresa, sin acceso a las bóvedas— y un escaneo de 3,2 millones de repositorios encontró **cinco modelos GGUF maliciosos** en Hugging Face. Y las pegas siguen: **177 nuevas** esta semana."
+    ],
+    "auspicio": {
+      "texto": "Espacio de auspicio disponible",
+      "detalle": "Presenta tu producto en la próxima edición",
+      "url": "https://empresas.devschile.cl"
+    }
+  },
+  "destacados": [
+    {
+      "titulo": "Hollowtide · Chronicle I: The Landing",
+      "url": "https://hollowtide.world/",
+      "descripcion": "Un **MMORPG personal** hecho en **Unreal Engine 5**, con la web en Svelte y una galería de arte conceptual. La demo jugable llega en dos semanas; por ahora se puede leer y escuchar la música.",
+      "tema": "Juegos",
+      "imagen": "assets-propuesta/hollowtide-thumb.jpg",
+      "por": "mgodoyr"
+    },
+    {
+      "titulo": "NVIDIA reincorporó a Jensen Huang al board",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director",
+      "descripcion": "El directorio lo reinstaló como **presidente, CEO y director**, y las acciones rebotaron tras una salida que tuvo a inversionistas amenazando con irse.",
+      "tema": "IA",
+      "imagen": "assets-propuesta/nvidia-thumb.jpg",
+      "por": "electricmonk"
+    },
+    {
+      "titulo": "pequalnp.com",
+      "url": "https://pequalnp.com/",
+      "descripcion": "Un **livestream de flotas de agentes de IA** intentando resolver **P vs NP** en público: cada intento, cada callejón sin salida y cada pista, a la vista.",
+      "tema": "Agentes",
+      "imagen": "assets-propuesta/pequalnp-thumb.png",
+      "por": "carlo"
+    },
+    {
+      "titulo": "Designed to Scale",
+      "url": "https://designed-to-scale.vercel.app/",
+      "descripcion": "Un **curso interactivo de system design** con diagramas animados: balanceo de carga, caché, sharding, consenso y colas. 40 lecciones, paso a paso.",
+      "tema": "Desarrollo",
+      "imagen": "assets-propuesta/designed-to-scale-thumb.jpg",
+      "por": "camilorivera86"
+    },
+    {
+      "titulo": "Claude Ship",
+      "url": "https://claude.com/resources/articles/introducing-claude-ship",
+      "descripcion": "La función con la que **Claude revisa pull requests**, los corrige y aprueba los que la política del equipo permita.",
+      "tema": "Agentes",
+      "imagen": "assets-propuesta/claude-ship-thumb.png",
+      "por": "arveja"
+    }
+  ],
+  "secciones": [
+    {
+      "tema": "IA y agentes",
+      "items": [
+        {
+          "titulo": "Fly.io volvió al plan gratuito y 1Password avisó de un incidente",
+          "descripcion": "**Fly.io** recuperó su free tier con **US$5 de uso al mes** después de haberlo cerrado, y **1Password** reconoció un incidente en sus sistemas de backend: según la empresa, las bóvedas de clientes no fueron accedidas.",
+          "por": "rherera",
+          "links": [
+            {
+              "texto": "el changelog de Fly.io",
+              "url": "https://fly.io/changelog/introducing-the-free-plan/?utm_campaign=November+Launches&utm_content=November+Launches&utm_medium=email_action&utm_source=customer.io"
+            },
+            {
+              "texto": "el aviso de 1Password",
+              "url": "https://1password.com/blog/update-on-nov-2026-security-incident"
+            }
+          ]
+        },
+        {
+          "titulo": "GLM-5.4, lo nuevo de Z.ai",
+          "descripcion": "La nueva versión del modelo de **Z.ai** llegó al canal y se sumó a la lista de opciones para probar agentes.",
+          "por": "hector",
+          "links": [
+            {
+              "texto": "GLM-5.4",
+              "url": "https://z.ai/blog/glm-5.4"
+            }
+          ]
+        },
+        {
+          "titulo": "La Messages API de Anthropic migró a Rust",
+          "descripcion": "Los equipos de agentes de Claude compararon la implementación antigua con una nueva en **Rust** y cazaron las diferencias entre una y otra.",
+          "por": "ecastillo",
+          "links": [
+            {
+              "texto": "la nota de Anthropic",
+              "url": "https://www.anthropic.com/research/migrating-api-to-rust"
+            }
+          ]
+        },
+        {
+          "titulo": "Modelos GGUF con malware en Hugging Face",
+          "descripcion": "Un escaneo de **3,2 millones de repositorios** encontró cinco modelos maliciosos descargados más de **2.400 veces**. Buen recordatorio para revisar de dónde baja el modelo.",
+          "por": "janogonzalez",
+          "links": [
+            {
+              "texto": "el reporte de Malspark",
+              "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/"
+            }
+          ]
+        },
+        {
+          "titulo": "Cicada: subtítulos en vivo y notas de reuniones",
+          "descripcion": "**Subtítulos en vivo**, interpretación simultánea y notas de reuniones, open source para **Mac, Windows, Linux y Android**.",
+          "por": "n.i.c.e.",
+          "links": [
+            {
+              "texto": "Cicada en GitHub",
+              "url": "https://github.com/wquguru/cicada"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tema": "Desarrollo",
+      "items": [
+        {
+          "titulo": "tabernetes: Kubernetes con pestañas del navegador",
+          "descripcion": "Un cluster de **Kubernetes** cuyos nodos son **pestañas del navegador**. Como suena.",
+          "por": "janogonzalez",
+          "links": [
+            {
+              "texto": "tabernetes",
+              "url": "https://tabernet.es"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tema": "Frontend",
+      "items": [
+        {
+          "titulo": "Tres UI libs de un solo archivo",
+          "descripcion": "**Soap Film UI** (ocho controles de película de jabón), **Cockpit UI** (once controles de cabina de mecha de los 90) y **Aura Clash UI** (doce controles con efectos de pelea de anime en WebGL2). Todas de un solo archivo y sin dependencias.",
+          "por": "camilorivera86",
+          "links": [
+            {
+              "texto": "Soap Film UI",
+              "url": "https://soap-film-ui.vercel.app/gallery/"
+            },
+            {
+              "texto": "Cockpit UI",
+              "url": "https://cockpit-ui-kit.vercel.app/gallery/"
+            },
+            {
+              "texto": "Aura Clash UI",
+              "url": "https://aura-clash-ui.vercel.app/gallery/"
+            }
+          ]
+        },
+        {
+          "titulo": "State of JavaScript 2026",
+          "descripcion": "La encuesta anual está abierta: sirve para retratar qué se usa de verdad en el ecosistema **JS**.",
+          "por": "yixlo",
+          "links": [
+            {
+              "texto": "responder la encuesta",
+              "url": "https://survey.devographics.com/es-ES/survey/state-of-js/2026"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tema": "Juegos",
+      "items": [
+        {
+          "titulo": "New Super Mario Bros. Wii en el navegador",
+          "descripcion": "Un port que, según quien lo probó, **anda terrible bien**.",
+          "por": "raul",
+          "links": [
+            {
+              "texto": "el port",
+              "url": "https://github.com/teaserlua/nsmbw-web-port"
+            }
+          ]
+        },
+        {
+          "titulo": "PortWatch VI",
+          "descripcion": "Un tracker en vivo de los intentos comunitarios por llevar **GTA VI** a PC.",
+          "por": "gmq",
+          "links": [
+            {
+              "texto": "PortWatch VI",
+              "url": "https://portwatch-vi.xyz/"
+            }
+          ]
+        },
+        {
+          "titulo": "Hogwarts Legacy + Quidditch Champions para Switch",
+          "descripcion": "El bundle para Switch quedó a **$5.899** en la eShop.",
+          "por": "jorgemedinaleigh",
+          "links": [
+            {
+              "texto": "la ficha del bundle",
+              "url": "https://www.nintendo.com/es-cl/store/products/hogwarts-legacy-plus-harry-potter-quidditch-champions-deluxe-editions-bundle-switch/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tema": "Hardware y DIY",
+      "items": [
+        {
+          "titulo": "BridgeThing: revivir el Spotify Car Thing",
+          "descripcion": "Para flashear el **Car Thing** y usarlo con app de iOS, Android o escritorio. Incluye los datos para comprar un **ESP32** sin morir en el intento.",
+          "por": "l3cat70",
+          "links": [
+            {
+              "texto": "BridgeThing",
+              "url": "https://bridgething.com/install/#stable"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tema": "Lifehacks",
+      "items": [
+        {
+          "titulo": "Discos de 18 TB por el millón de pesos",
+          "descripcion": "Los **WD Red Pro de 18 TB** están por el millón y la tendencia sigue al alza. Para quien estaba esperando que bajaran.",
+          "por": "asilva",
+          "links": [
+            {
+              "texto": "el precio en Solotodo",
+              "url": "https://www.solotodo.cl/products/253254-western-digital-red-pro-18-tb-wd181kfgx"
+            }
+          ]
+        },
+        {
+          "titulo": "La estafa de las reseñas en Mercado Libre",
+          "descripcion": "Un hilo que desarma cómo funcionan las **reseñas infladas** en la plataforma y qué señales conviene mirar antes de comprar.",
+          "por": "ivm",
+          "links": [
+            {
+              "texto": "el hilo en r/chile",
+              "url": "https://old.reddit.com/r/chile/comments/1y6hps1/la_estafa_de_las_reseñas_mercado_libre/"
+            }
+          ]
+        },
+        {
+          "titulo": "Vans con 20% de descuento adicional",
+          "descripcion": "En **Vans.cl** hay descuentos y el código `CAMIBLACK20` suma un **20% adicional**.",
+          "por": "codeagainst",
+          "links": [
+            {
+              "texto": "Vans.cl",
+              "url": "https://www.vans.cl"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tema": "Comunidad",
+      "items": [
+        {
+          "titulo": "Un sitio personal reconstruido con Gleam",
+          "descripcion": "El resultado de rehacer un sitio propio con **Gleam** quedó tan bien que terminó compartido en el canal.",
+          "por": "camilo",
+          "links": [
+            {
+              "texto": "ninjas.cl",
+              "url": "https://ninjas.cl/"
+            }
+          ]
+        },
+        {
+          "titulo": "Soy devsChile pide actualización en Android",
+          "descripcion": "La app de la comunidad tiene una actualización pendiente en Android; quien pueda, a actualizar.",
+          "por": "hector",
+          "links": [
+            {
+              "texto": "Soy devsChile en Google Play",
+              "url": "https://play.google.com/store/apps/details?id=cl.devschile.soy"
+            }
+          ]
+        },
+        {
+          "titulo": "Encuesta anónima sobre IA en las empresas",
+          "descripcion": "Una **encuesta de un minuto** y anónima sobre cómo las empresas están impulsando el uso de **IA** entre sus equipos.",
+          "por": "jorgeepunan",
+          "links": [
+            {
+              "texto": "responder la encuesta",
+              "url": "https://tally.so/r/ArB97e"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tema": "Música y cultura",
+      "items": [
+        {
+          "titulo": "DJ sets al azar, sin algoritmo",
+          "descripcion": "**Totally Not Radio** y **The Cat Rave** son dos formas de escuchar sets al azar: una radio y un selector, sin recomendaciones de por medio.",
+          "por": "livercake",
+          "links": [
+            {
+              "texto": "Totally Not Radio",
+              "url": "https://totallynotradio.netlify.app/"
+            },
+            {
+              "texto": "The Cat Rave",
+              "url": "https://thecatrave.com/selector"
+            }
+          ]
+        },
+        {
+          "titulo": "typo/graphic posters",
+          "descripcion": "Un archivo de **afiches tipográficos y gráficos** que existe desde 2008 y sigue sumando piezas.",
+          "por": "ditt0",
+          "links": [
+            {
+              "texto": "el archivo",
+              "url": "https://www.typographicposters.com/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tema": "Dinero y mercados",
+      "items": [
+        {
+          "titulo": "El dólar sobre los $1.030 y NVIDIA en creditwatch",
+          "descripcion": "El dólar se instaló sobre los **$1.030** y **S&P** puso a NVIDIA en **creditwatch** por preocupaciones de gobernanza.",
+          "por": "jaime",
+          "links": [
+            {
+              "texto": "la nota de Investing",
+              "url": "https://es.investing.com/news/stock-market-news/sp-pone-a-nvidia-en-creditwatch-por-preocupaciones-de-gobernanza-3944193"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "compactos": {
+    "titulo": "También sonaron",
+    "items": [
+      {
+        "titulo": "Byte-Sized Algorithms: algoritmos con diagramas animados",
+        "url": "https://byte-sized-algorithms.vercel.app/#/big-o/1"
+      },
+      {
+        "titulo": "CSS Zen Garden sigue online",
+        "url": "https://csszengarden.com/"
+      },
+      {
+        "titulo": "Bambu Lab S1, la impresora 3D que dio ganas de justificar el gasto",
+        "url": "https://us.store.bambulab.com/products/s1"
+      }
+    ]
+  },
+  "pegas": {
+    "titulo": "Pegas de la semana",
+    "total": 177,
+    "intro": "La semana cerró con **177 pegas nuevas** publicadas en pegas.devschile.cl: **41 declaradas remotas** y **46 con sueldo** a la vista. El sábado llegó la tanda más grande, con **55** de una vez.",
+    "destacadas": [
+      {
+        "titulo": "Engineering Manager, Data Acquisition Livecheck",
+        "empresa": "Checkr",
+        "detalle": "Chile",
+        "sueldo": "USD 6.700–8.000/mes",
+        "url": "https://www.getonbrd.com/jobs/engineering-manager-data-acquisition-livecheck-checkr-santiago"
+      },
+      {
+        "titulo": "Lead VoIP Engineer (Asterisk, Vicidial)",
+        "empresa": "RingVex",
+        "detalle": "remoto",
+        "sueldo": "USD 5.000–7.000/mes",
+        "url": "https://www.getonbrd.com/jobs/lead-voip-engineer-asterisk-vicidial-ringvex-llc-remote"
+      }
+    ],
+    "cta": "Ver todas las pegas →",
+    "url": "https://pegas.devschile.cl"
+  },
+  "cierre": {
+    "texto": "Nos leemos la próxima semana.",
+    "proyecto": {
+      "etiqueta": "Proyecto devsChile",
+      "titulo": "ShowCase",
+      "descripcion": "El portafolio de **proyectos personales y emprendimientos** de la comunidad: apps, sitios, juegos y experimentos. Date una vuelta y súmate con el tuyo.",
+      "url": "https://showcase.devschile.cl/",
+      "cta": "Ver proyectos →"
+    }
+  }
+}
