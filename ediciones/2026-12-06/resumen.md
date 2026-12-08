@@ -70,7 +70,7 @@ Lo que se está construyendo acá. Cada semana elegimos uno o dos desde los issu
 
 La semana cerró con **155 pegas nuevas** publicadas en pegas.devschile.cl: **24 declaradas remotas** y **23 con sueldo** a la vista. La tanda más grande llegó el jueves, con **35** de una vez.
 
-- **[Full Stack Developer Senior](https://www.takealuk.com/job_offers/full-stack-developer-senior-datascope-chile-40700)** · DataScope · Las Condes · híbrida · CLP 2.800.000–4.000.000/mes
+- **[Full Stack Developer Senior](https://www.takealuk.com/job_offers/full-stack-developer-senior-datascope-chile-41018)** · DataScope · Las Condes · híbrida · CLP 2.800.000–4.000.000/mes
 - **[Back-end Engineer (Python)](https://www.getonbrd.com/jobs/backend-engineer-python-fren-one-remote)** · Fren One · remoto · USD 2.500–4.000/mes
 
 [Ver todas las pegas →](https://pegas.devschile.cl)

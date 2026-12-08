@@ -1,0 +1,296 @@
+{
+  "edicion": "2026-12-06",
+  "links": [
+    {
+      "url": "https://t3.codes/",
+      "titulo": "t3.codes",
+      "canal": "Lo más comentado",
+      "contexto": "t3.codes — El control plane open source para agentes de código: interfaz propia sobre los CLI de Claude Code y Codex, sesiones por proyecto y manejo seguro de API keys. En el hilo se comparó con Orca y Paseo, con la conclusión de que la elección pasa por cómo te gusta organizar el trabajo. · compartido por hector",
+      "tags": [
+        "agentes",
+        "open-source",
+        "herramientas"
+      ]
+    },
+    {
+      "url": "https://blog.jetbrains.com/blog/2026/12/01/jetbrains-at-26-our-priorities/",
+      "titulo": "JetBrains at 26: Our Priorities",
+      "canal": "Lo más comentado",
+      "contexto": "JetBrains at 26: Our Priorities — La compañía cumple 26 años y anunció un programa de salida voluntaria y apoyo para parte de su equipo, junto con las prioridades que marcarán sus productos y clientes de aquí en adelante. · compartido por janogonzalez",
+      "tags": [
+        "noticias",
+        "herramientas"
+      ]
+    },
+    {
+      "url": "https://anvil.neorgon.com/",
+      "titulo": "Anvil",
+      "canal": "Lo más comentado",
+      "contexto": "Anvil — Una app de escritorio gratis y open source que instala motores de IA locales, encuentra los modelos que calzan con tu equipo y los benchmarkea para comparar velocidades con números. Sin cuenta ni telemetría. · compartido por lucioadons",
+      "tags": [
+        "ia",
+        "open-source",
+        "herramientas"
+      ]
+    },
+    {
+      "url": "https://abliteration.ai/",
+      "titulo": "Abliteration",
+      "canal": "Lo más comentado",
+      "contexto": "Abliteration — Un proveedor de modelos sin restricciones para trabajo de alto riesgo: API compatible con OpenAI y retención cero de datos. Salió en la conversación sobre qué modelo usar para pruebas locales que no rechazan instrucciones. · compartido por davidlaym",
+      "tags": [
+        "ia",
+        "agentes"
+      ]
+    },
+    {
+      "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
+      "titulo": "A Visual Guide to Agent Harnesses",
+      "canal": "Lo más comentado",
+      "contexto": "A Visual Guide to Agent Harnesses — Un recorrido visual por los harnesses de agentes —Pi, OpenCode, Hermes y OpenClaw— para entender qué hace cada pieza cuando pones un modelo a trabajar con herramientas. · compartido por janogonzalez",
+      "tags": [
+        "agentes",
+        "ia",
+        "lectura"
+      ]
+    },
+    {
+      "url": "https://play.google.com/store/apps/details?id=com.neorgon.phonecheck",
+      "titulo": "Celular Listo",
+      "canal": "Proyectos de la comunidad",
+      "contexto": "Celular Listo — La nueva app del Sello devsChile: una lista de revisión para dejar bien configurado el Android de un familiar —copias de seguridad, bloqueo de pantalla, contactos de emergencia, tamaño del texto y permisos—. Guía paso a paso donde Android no lo permite, funciona sin internet, cuentas ni anuncios y guar…",
+      "tags": [
+        "devschile",
+        "mobile"
+      ]
+    },
+    {
+      "url": "https://www.superlogical.com/rex/docs/what-is-rex",
+      "titulo": "Rex: el terminal del creador de Ghostty que también apunta a los agentes",
+      "canal": "IA y agentes",
+      "contexto": "Rex: el terminal del creador de Ghostty que también apunta a los agentes — Un terminal nativo construido sobre libghostty, con multiplexor propio, que apunta a manejar agentes desde la misma superficie. Se suma a la lista donde ya están Orca, t3 y Paseo. · compartido por rherera",
+      "tags": [
+        "agentes",
+        "herramientas"
+      ]
+    },
+    {
+      "url": "https://github.com/tt-a1i/archify",
+      "titulo": "Archify: diagramas desde una idea o un repo",
+      "canal": "IA y agentes",
+      "contexto": "Archify: diagramas desde una idea o un repo — Un Agent Skill que convierte una idea, un plan o un codebase en diagramas interactivos, diagnóstico de arquitectura o walkthroughs de PR. En el canal se probó con Codex para diagramar una request web completa. · compartido por arveja",
+      "tags": [
+        "agentes",
+        "open-source",
+        "herramientas"
+      ]
+    },
+    {
+      "url": "https://orca.dev/bots",
+      "titulo": "Los bots de Orca salen del IDE y llegan a Slack",
+      "canal": "IA y agentes",
+      "contexto": "Los bots de Orca salen del IDE y llegan a Slack — Orca Bots corre dentro de Orca, el IDE open source de agentes: usan tu propio Claude Code o Codex y se les puede hablar desde Slack, Linear o GitHub, con intervención humana cuando haga falta. · compartido por arveja",
+      "tags": [
+        "agentes",
+        "open-source"
+      ]
+    },
+    {
+      "url": "https://github.com/dotnet/skills",
+      "titulo": "Skills de .NET para agentes de código",
+      "canal": "IA y agentes",
+      "contexto": "Skills de .NET para agentes de código — El repo oficial de skills para asistentes de código que trabajan con .NET y C#: buenas prácticas empaquetadas para que el agente las siga. Salió en la pregunta por cómo speedrunear .NET Core. · compartido por codeagainst",
+      "tags": [
+        "agentes",
+        "lenguajes",
+        "open-source"
+      ]
+    },
+    {
+      "url": "https://shirudo.dev/",
+      "titulo": "shirudo: seguridad con BPF para Linux",
+      "canal": "Seguridad y sistemas",
+      "contexto": "shirudo: seguridad con BPF para Linux — Una plataforma de seguridad basada en BPF: cada target corre solo el BPF firmado por su operador, los cambios se miden en el TPM y la funcionalidad se reparte como upatches firmados desde registros OCI. · compartido por jorgeepunan",
+      "tags": [
+        "seguridad",
+        "infra"
+      ]
+    },
+    {
+      "url": "https://www.eigenq.com/product",
+      "titulo": "EigenQ: criptografía post-cuántica en hardware",
+      "canal": "Seguridad y sistemas",
+      "contexto": "EigenQ: criptografía post-cuántica en hardware — Algoritmos híbridos ML-KEM y ML-DSA conviviendo con la criptografía actual, entropía cuántica y atestación de dispositivo desde el arranque. La plataforma PQC+ apunta a migrar sin reescribir todo. · compartido por jorgeepunan",
+      "tags": [
+        "seguridad",
+        "hardware"
+      ]
+    },
+    {
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "titulo": "Anthropic y OpenAI firman una declaración sobre criptografía",
+      "canal": "Seguridad y sistemas",
+      "contexto": "Anthropic y OpenAI firman una declaración sobre criptografía — Una declaración conjunta de las dos compañías sobre los avances recientes en criptografía, en una semana donde la seguridad post-cuántica volvió a aparecer en la conversación. · compartido por janogonzalez",
+      "tags": [
+        "seguridad",
+        "noticias"
+      ]
+    },
+    {
+      "url": "https://back2oldgames.com/",
+      "titulo": "back2oldgames: 23.500 juegos clásicos en el navegador",
+      "canal": "Juegos",
+      "contexto": "back2oldgames: 23.500 juegos clásicos en el navegador — Una biblioteca de 23.500 juegos clásicos para 57 consolas, con 23.056 jugables en el navegador. La comunidad la encontró parecida a Supermuseum y resultó ser de un desarrollador chileno. · compartido por livercake",
+      "tags": [
+        "juegos",
+        "retro"
+      ]
+    },
+    {
+      "url": "https://github.com/jeff-strutb/brally",
+      "titulo": "Brally: Top Gear Rally descompilado para PC",
+      "canal": "Juegos",
+      "contexto": "Brally: Top Gear Rally descompilado para PC — Un proyecto de decompilación de Boss Rally / Top Gear Rally para jugarlo en PC. · compartido por panconpalta",
+      "tags": [
+        "juegos",
+        "retro",
+        "open-source"
+      ]
+    },
+    {
+      "url": "https://antgames.ai/es/",
+      "titulo": "Ant Games: cuatro juegos de navegador hechos con IA",
+      "canal": "Juegos",
+      "contexto": "Ant Games: cuatro juegos de navegador hechos con IA — Cuatro juegos gratis, sin registro y sin pay-to-win hechos con ayuda de Claude Code: constructor de naves 3D, pruebas de puentes, un roguelite y más. Corren en PC y móvil. · compartido por info364",
+      "tags": [
+        "juegos",
+        "ia"
+      ]
+    },
+    {
+      "url": "https://www.passline.com/eventos-plano/sinfonia-de-las-almas-elden-ring-dark-souls-y-bloodborne",
+      "titulo": "Sinfonía de las Almas: los souls en concierto",
+      "canal": "Música y cultura",
+      "contexto": "Sinfonía de las Almas: los souls en concierto — En abril, una sinfónica interpreta música de Elden Ring, Dark Souls y Bloodborne. Entradas por Passline. · compartido por rherera",
+      "tags": [
+        "musica",
+        "eventos",
+        "juegos"
+      ]
+    },
+    {
+      "url": "https://xetera.dev/article/finding-your-isp-routers-credentials",
+      "titulo": "Cómo sacar las credenciales PPPoE de tu router",
+      "canal": "Lifehacks y DIY",
+      "contexto": "Cómo sacar las credenciales PPPoE de tu router — Una guía para encontrar el usuario y la contraseña PPPoE que el ISP dejó en el router y así configurar tu propio equipo sin depender del soporte. · compartido por alvaro.bahamondes",
+      "tags": [
+        "lectura",
+        "hogar"
+      ]
+    },
+    {
+      "url": "https://madera.app/",
+      "titulo": "madera.app: muebles a medida sin pelear con los cortes",
+      "canal": "Lifehacks y DIY",
+      "contexto": "madera.app: muebles a medida sin pelear con los cortes — Una app para diseñar muebles y obtener la lista de cortes que necesitas. En el canal quedó la duda de qué tan bien resuelve el corte real, así que se agradecen experiencias. · compartido por n.i.c.e.",
+      "tags": [
+        "hogar",
+        "herramientas"
+      ]
+    },
+    {
+      "url": "https://trabajoremoto.cl/encuesta-futuro-del-trabajo-2026",
+      "titulo": "La encuesta Futuro del Trabajo 2026 ya tiene resultados",
+      "canal": "Comunidad y trabajo",
+      "contexto": "La encuesta Futuro del Trabajo 2026 ya tiene resultados — 49 programadores contaron qué cambió con la IA en su día a día: qué quedó del trabajo de escribir código y qué sigue igual. · compartido por nicolasgomezespejo",
+      "tags": [
+        "carrera",
+        "chile"
+      ]
+    },
+    {
+      "url": "https://www.corfo.gob.cl/sites/becascapitalhumano/convocatoria/inteligencia-artificial-2026/",
+      "titulo": "Beca CORFO para el diplomado de agentes conversacionales",
+      "canal": "Comunidad y trabajo",
+      "contexto": "Beca CORFO para el diplomado de agentes conversacionales — 388 becas para un diplomado de 140 horas en desarrollo fullstack de agentes conversacionales de IA. Ojo: la matrícula de $190.000 corre por cuenta de quien queda seleccionado. · compartido por jorgeepunan",
+      "tags": [
+        "aprendizaje",
+        "chile",
+        "ia"
+      ]
+    },
+    {
+      "url": "https://grok.com/news/cursor-is-now-grok-build",
+      "titulo": "Cursor ahora es Grok Build",
+      "canal": "También sonaron",
+      "contexto": "Cursor ahora es Grok Build",
+      "tags": [
+        "noticias",
+        "ia"
+      ]
+    },
+    {
+      "url": "https://superdeluxegames.jp/collections/earthion",
+      "titulo": "Earthion: ediciones físicas para coleccionistas",
+      "canal": "También sonaron",
+      "contexto": "Earthion: ediciones físicas para coleccionistas",
+      "tags": [
+        "juegos",
+        "compras"
+      ]
+    },
+    {
+      "url": "https://github.com/reisxd/TizenBrew",
+      "titulo": "TizenBrew: apps para la tele Samsung sin Tizen Studio",
+      "canal": "También sonaron",
+      "contexto": "TizenBrew: apps para la tele Samsung sin Tizen Studio",
+      "tags": [
+        "open-source",
+        "hogar",
+        "hardware"
+      ]
+    },
+    {
+      "url": "https://github.com/NinjasCL/spinners/blob/main/aves.json",
+      "titulo": "Aves de Chile para los spinners de Claude Code",
+      "canal": "También sonaron",
+      "contexto": "Aves de Chile para los spinners de Claude Code",
+      "tags": [
+        "devschile",
+        "agentes"
+      ]
+    },
+    {
+      "url": "https://cnnespanol.cnn.com/2026/12/01/eeuu/muere-96-anios-warren-buffett-trax",
+      "titulo": "Muere Warren Buffett a los 96 años",
+      "canal": "También sonaron",
+      "contexto": "Muere Warren Buffett a los 96 años",
+      "tags": [
+        "noticias",
+        "finanzas"
+      ]
+    },
+    {
+      "url": "https://www.takealuk.com/job_offers/full-stack-developer-senior-datascope-chile-41018",
+      "titulo": "Full Stack Developer Senior",
+      "canal": "#trabajos",
+      "contexto": "Full Stack Developer Senior · DataScope · Las Condes · híbrida · CLP 2.800.000–4.000.000/mes",
+      "tags": [
+        "pegas",
+        "frontend",
+        "backend",
+        "chile"
+      ]
+    },
+    {
+      "url": "https://www.getonbrd.com/jobs/backend-engineer-python-fren-one-remote",
+      "titulo": "Back-end Engineer (Python)",
+      "canal": "#trabajos",
+      "contexto": "Back-end Engineer (Python) · Fren One · remoto · USD 2.500–4.000/mes",
+      "tags": [
+        "pegas",
+        "backend"
+      ]
+    }
+  ]
+}
