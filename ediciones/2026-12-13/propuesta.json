@@ -1,0 +1,219 @@
+{
+  "hero": {
+    "titulo": "El rol del dev con agentes, el recorte de Spotify y 238 pegas nuevas",
+    "bajada": [
+      "La conversación más larga de la semana partió preguntando si alguien quiere **alejarse del desarrollo web** y derivó en qué hace hoy quien trabaja con agentes: se habló de sistemas embebidos y ciberseguridad como caminos posibles, y de cómo el rol ahora mezcla producto, soporte y DevOps. En herramientas, el **review de código con IA** tuvo su propia discusión: una opción open source de Alibaba se comparó con CodeRabbit en costo y tokens. En la industria, **Spotify anunció un recorte del 5%** de su personal y la conversación se fue a cómo funcionan los *workers council* en Alemania frente a los sindicatos locales."
+    ],
+    "auspicio": {
+      "texto": "Espacio de auspicio disponible",
+      "detalle": "Presenta tu producto en la próxima edición",
+      "url": "https://empresas.devschile.cl"
+    }
+  },
+  "destacados": [
+    {
+      "titulo": "¿Leen los bots de IA el llms.txt, los alternates en Markdown, el SKILL.md o el MCP?",
+      "url": "https://tornikeo.com/do-ai-bots-read-llms-txt-markdown-mcp/",
+      "descripcion": "Un experimento de **14 días** con 87.381 invocaciones miró qué formatos de descubrimiento usan realmente los bots. Los crawlers de búsqueda como Googlebot se quedan **solo con el HTML**, los **alternates en Markdown** sí los siguen ClaudeBot, ExaSearchBot y Applebot, y el **llms.txt** lo leen los agentes en vivo (ChatGPT-User, Claude-User, ExaUser). Para publicar, **curl le ganó 196 a 1 al MCP**.",
+      "tema": "IA y agentes",
+      "por": "jorgeepunan"
+    },
+    {
+      "titulo": "Earth 64: cualquier lugar de la Tierra como nivel de Super Mario 64",
+      "url": "https://supermochi64.github.io/earth64/",
+      "descripcion": "Elige una zona en el mapa y la app construye sus calles, árboles y terreno en un **ROM de Super Mario 64** que corre en el navegador. Pide subir tu propia copia del juego: la app solo agrega el nivel.",
+      "tema": "Juegos",
+      "por": "livercake"
+    },
+    {
+      "titulo": "Alien Metal, de King Gizzard & The Lizard Wizard",
+      "url": "https://kinggizzard.bandcamp.com/album/alien-metal",
+      "descripcion": "La banda cambió de registro y sacó un disco **electrónico**, hecho con **sintetizadores modulares**. Originalmente iba a ser un lanzamiento doble junto a *Entropy*.",
+      "tema": "Música",
+      "por": "livercake"
+    },
+    {
+      "titulo": "Frank Miller, historietista detrás de Batman: The Dark Knight Returns y Sin City, muere a los 69 años",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/",
+      "descripcion": "El escritor y dibujante detrás de **Daredevil: Born Again**, **Batman: Year One** y **300** revolucionó el cómic con un estilo que marcó a toda una generación de lectores.",
+      "tema": "Cultura",
+      "por": "carlo"
+    },
+    {
+      "titulo": "Spotify recortará el 5% de su personal y anticipa más reducciones en 2027",
+      "url": "https://www.cnbc.com/2026/12/09/spotify-layoff-workforce-job-cuts.html",
+      "descripcion": "Spotify **reducirá cerca del 5%** de su personal como parte de una reorganización que podría traer más recortes el próximo año. En Alemania y Países Bajos los cambios pasan por consulta a los **workers council**.",
+      "tema": "Trabajo e industria",
+      "por": "janogonzalez"
+    }
+  ],
+  "proyectos": {
+    "titulo": "Proyectos de la comunidad",
+    "intro": "Lo que se está construyendo acá. Cada semana elegimos uno o dos desde los issues del repositorio.",
+    "items": [
+      {
+        "titulo": "Georg md",
+        "url": "https://www.dasgeorg.cc/md/",
+        "descripcion": "Un **editor de Markdown nativo para macOS**, liviano: se formatea mientras escribes, con Quick Look y **sin telemetría**. Los archivos quedan como `.md` planos.",
+        "por": "jorgeepunan",
+        "cta": "Conocer Georg md →"
+      }
+    ]
+  },
+  "secciones": [
+    {
+      "tema": "IA y agentes",
+      "items": [
+        {
+          "titulo": "Open Code Review: review de código open source de Alibaba",
+          "descripcion": "Una herramienta de **arquitectura híbrida** —pipelines deterministas más un agente LLM— que entrega comentarios por línea. En el hilo la compararon con CodeRabbit: según se citó, usa **cerca de un noveno de los tokens** de un agente general, a costa de encontrar menos problemas, y para algunos resultó más barato pagar un servicio que mantener la infraestructura propia.",
+          "por": "arveja",
+          "links": [
+            { "texto": "alibaba/open-code-review en GitHub", "url": "https://github.com/alibaba/open-code-review" }
+          ]
+        },
+        {
+          "titulo": "Georg port: los servidores locales que tus agentes dejaron corriendo",
+          "descripcion": "Una **app nativa para macOS** de menos de 2 MB que lista cada proceso escuchando en un puerto, agrupado por proyecto, e indica **qué tan seguro es cerrarlo**. Firma y notarizada por Apple, hecha por un miembro de la comunidad.",
+          "por": "jorgeepunan",
+          "links": [
+            { "texto": "Georg port", "url": "https://www.dasgeorg.cc/port/" }
+          ]
+        },
+        {
+          "titulo": "All Code Is Slop (Except Mine)",
+          "descripcion": "Una charla sobre lo que cuesta **entender código que no pasó por tus manos** y sobre cómo mantener el criterio propio cuando el que escribe es un agente.",
+          "por": "arveja",
+          "links": [
+            { "texto": "La charla en YouTube", "url": "https://www.youtube.com/watch?v=O_zcc6Xl12g" }
+          ]
+        },
+        {
+          "titulo": "Curso de agentes de IA de Hugging Face",
+          "descripcion": "Un curso **gratis** para aprender a construir agentes, desde la introducción hasta frameworks como smolagents y LangGraph, con una unidad extra de **observabilidad y evaluación** y un proyecto final con certificación.",
+          "por": "carlo",
+          "links": [
+            { "texto": "AI Agents Course", "url": "https://huggingface.co/learn/agents-course/unit0/introduction" }
+          ]
+        }
+      ]
+    },
+    {
+      "tema": "Desarrollo y frontend",
+      "items": [
+        {
+          "titulo": "Garo: un lenguaje orientado a arreglos con operadores compuestos",
+          "descripcion": "Cada operador es **una sílaba** armada a partir de lo que hace, sobre qué corre y cómo termina. Se puede probar en el navegador.",
+          "por": "janogonzalez",
+          "links": [
+            { "texto": "Garo", "url": "https://garo-lang.interjectedfuture.com" }
+          ]
+        },
+        {
+          "titulo": "Materia UI: la interfaz de Final Fantasy VII para React",
+          "descripcion": "**45 componentes pixel-perfect** de Final Fantasy VII, **6 temas de color** de las ventanas clásicas y los efectos de sonido del menú incluidos.",
+          "por": "camilorivera86",
+          "links": [
+            { "texto": "materia-ui", "url": "https://www.materia-ui.com/" }
+          ]
+        },
+        {
+          "titulo": "Jiggicons: más de 6.000 íconos animados con sonido espacial",
+          "descripcion": "Íconos que **se mueven y suenan** como lo que representan, con audio espacial. Pago único, sin suscripción.",
+          "por": "jorgeepunan",
+          "links": [
+            { "texto": "Jiggicons", "url": "https://jiggicons.com/" }
+          ]
+        }
+      ]
+    },
+    {
+      "tema": "Juegos",
+      "items": [
+        {
+          "titulo": "Caves of Qud: Diaspora, la primera expansión de Caves of Qud",
+          "descripcion": "Juega como **planta o animal mutado** con nuevas mutaciones, criaturas, objetos y **caravanas nómades**. En el canal la compararon con el modo aventura de Dwarf Fortress, pero con historia propia.",
+          "por": "gmq",
+          "links": [
+            { "texto": "Caves of Qud: Diaspora en Steam", "url": "https://store.steampowered.com/app/5249200/Caves_of_Qud_Diaspora/" }
+          ]
+        }
+      ]
+    },
+    {
+      "tema": "Trabajo e industria",
+      "items": [
+        {
+          "titulo": "Claude Corps: un fellowship pagado de Anthropic y CodePath para construir IA en organizaciones sin fines de lucro",
+          "descripcion": "Un programa de **12 meses**, a tiempo completo y con un sueldo de **85.000 dólares**, para construir herramientas de IA dentro de una organización sin fines de lucro en Estados Unidos. No exige título ni experiencia previa en programación: el primer paso son dos cursos online gratis.",
+          "por": "jorgeepunan",
+          "links": [
+            { "texto": "CodePath Claude Corps", "url": "https://www.codepath.org/claude-corps" }
+          ]
+        },
+        {
+          "titulo": "SaveMoney: IA para finanzas personales, y la duda de conectar el banco",
+          "descripcion": "Organiza las finanzas **conectando el banco** o contándole los gastos a una asistente en la app. La conversación se inclinó por **no entregar credenciales** a servicios de terceros: una persona contó que lo usa solo para buscar descuentos, sin cuentas vinculadas.",
+          "por": "eseceve",
+          "links": [
+            { "texto": "SaveMoney", "url": "https://savemoney.cl/" }
+          ]
+        }
+      ]
+    },
+    {
+      "tema": "Comunidad",
+      "items": [
+        {
+          "titulo": "Claude Frontier Academy: la academia de Anthropic para formar 10.000 ingenieros",
+          "descripcion": "Un programa **presencial de varios días** en San Francisco, Nueva York y Londres, seguido de una **residencia de 12 semanas**. Anthropic invierte **100 millones de dólares** para formar a 10.000 ingenieros hasta fines de 2027. La participación es por **nominación de la empresa**.",
+          "por": "lucioadons",
+          "links": [
+            { "texto": "Claude Frontier Academy", "url": "https://www.anthropic.com/news/claude-frontier-academy" }
+          ]
+        }
+      ]
+    }
+  ],
+  "compactos": {
+    "titulo": "También sonaron",
+    "items": [
+      { "titulo": "State of AI 2026, el estudio de OpenRouter", "url": "https://openrouter.ai/state-of-ai/2026" },
+      { "titulo": "pstack, el set de skills que usa a diario un ingeniero de Cursor", "url": "https://github.com/cursor/plugins/tree/main/pstack" },
+      { "titulo": "GPT-6.3 Astra, el nuevo modelo insignia de OpenAI", "url": "https://openai.com/index/introducing-gpt-6-3-astra/" }
+    ]
+  },
+  "pegas": {
+    "titulo": "Pegas de la semana",
+    "total": 238,
+    "intro": "La semana cerró con **238 pegas nuevas** publicadas en pegas.devschile.cl: **87 declaradas remotas** y **76 con sueldo** a la vista. La tanda más grande llegó el viernes, con **84** de una vez.",
+    "destacadas": [
+      {
+        "titulo": "Senior Back-end Engineer (Kotlin), Real Time Market Data",
+        "empresa": "Scanz",
+        "detalle": "remoto",
+        "sueldo": "USD 4.500–6.000/mes",
+        "url": "https://www.getonbrd.com/empleos/desarrollo-mobile/senior-backend-engineer-kotlin-real-time-market-data-scanz-remote"
+      },
+      {
+        "titulo": "Ingeniero Back-end",
+        "empresa": "Tazki",
+        "detalle": "Santiago",
+        "sueldo": "USD 2.900–3.900/mes",
+        "url": "https://www.getonbrd.com/empleos/programacion/ingeniero-backend-tazki-santiago"
+      }
+    ],
+    "cta": "Ver todas las pegas →",
+    "url": "https://pegas.devschile.cl"
+  },
+  "cierre": {
+    "texto": "Que el próximo commit venga con contexto y sin sorpresas.",
+    "proyecto": {
+      "etiqueta": "Proyecto devsChile",
+      "titulo": "ShowCase",
+      "descripcion": "El escaparate de los proyectos de la comunidad: páginas, apps y experimentos hechos acá. Si tienes algo que mostrar, este es el lugar.",
+      "url": "https://showcase.devschile.cl/",
+      "cta": "Ver proyectos →"
+    }
+  }
+}
