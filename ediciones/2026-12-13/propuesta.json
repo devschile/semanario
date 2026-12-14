@@ -93,6 +93,15 @@
           "links": [
             { "texto": "AI Agents Course", "url": "https://huggingface.co/learn/agents-course/unit0/introduction" }
           ]
+        },
+        {
+          "titulo": "Anvil, la app que armé para medir el rendimiento real de mi PC",
+          "descripcion": "Un post del **Log de devsChile** sobre **IA local**: cómo el motor **Strata** reparte un modelo entre tarjeta de video, RAM y disco para correr uno de **763 mil millones de parámetros** en un PC común, y las reglas que sigue el autor para medir velocidad con datos y no a ojo. Cierra con una guía de cuánto hardware conviene comprar según el presupuesto.",
+          "por": "lucioadons",
+          "links": [
+            { "texto": "Leer el post en el Log", "url": "https://log.devschile.cl/anvil-la-app-que-arme-para-medir-el-rendimiento-real-de-mi-pc/" },
+            { "texto": "Anvil", "url": "https://anvil.neorgon.com/" }
+          ]
         }
       ]
     },

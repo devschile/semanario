@@ -9,7 +9,7 @@
 
 La conversación más larga de la semana partió preguntando si alguien quiere **alejarse del desarrollo web** y derivó en qué hace hoy quien trabaja con agentes: se habló de sistemas embebidos y ciberseguridad como caminos posibles, y de cómo el rol ahora mezcla producto, soporte y DevOps. En herramientas, el **review de código con IA** tuvo su propia discusión: una opción open source de Alibaba se comparó con CodeRabbit en costo y tokens. En la industria, **Spotify anunció un recorte del 5%** de su personal y la conversación se fue a cómo funcionan los *workers council* en Alemania frente a los sindicatos locales.
 
-**19 links · 5 temas · 238 pegas nuevas**
+**21 links · 5 temas · 238 pegas nuevas**
 
 ## Lo más comentado
 
@@ -30,6 +30,8 @@ Lo que se está construyendo acá. Cada semana elegimos uno o dos desde los issu
 - **[Open Code Review: review de código open source de Alibaba](https://github.com/alibaba/open-code-review)** — Una herramienta de **arquitectura híbrida** —pipelines deterministas más un agente LLM— que entrega comentarios por línea. En el hilo la compararon con CodeRabbit: según se citó, usa **cerca de un noveno de los tokens** de un agente general, a costa de encontrar menos problemas, y para algunos resultó más barato pagar un servicio que mantener la infraestructura propia. · compartido por `arveja`
 - **[All Code Is Slop (Except Mine)](https://www.youtube.com/watch?v=O_zcc6Xl12g)** — Una charla sobre lo que cuesta **entender código que no pasó por tus manos** y sobre cómo mantener el criterio propio cuando el que escribe es un agente. · compartido por `arveja`
 - **[Curso de agentes de IA de Hugging Face](https://huggingface.co/learn/agents-course/unit0/introduction)** — Un curso **gratis** para aprender a construir agentes, desde la introducción hasta frameworks como smolagents y LangGraph, con una unidad extra de **observabilidad y evaluación** y un proyecto final con certificación. · compartido por `carlo`
+- **[Anvil, la app que armé para medir el rendimiento real de mi PC](https://log.devschile.cl/anvil-la-app-que-arme-para-medir-el-rendimiento-real-de-mi-pc/)** — Un post del **Log de devsChile** sobre **IA local**: cómo el motor **Strata** reparte un modelo entre tarjeta de video, RAM y disco para correr uno de **763 mil millones de parámetros** en un PC común, y las reglas que sigue el autor para medir velocidad con datos y no a ojo. Cierra con una guía de cuánto hardware conviene comprar según el presupuesto. · compartido por `lucioadons`
+  - [Anvil](https://anvil.neorgon.com/)
 
 ## Desarrollo y frontend
 

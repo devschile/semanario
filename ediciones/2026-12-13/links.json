@@ -94,6 +94,29 @@
       ]
     },
     {
+      "url": "https://log.devschile.cl/anvil-la-app-que-arme-para-medir-el-rendimiento-real-de-mi-pc/",
+      "titulo": "Anvil, la app que armé para medir el rendimiento real de mi PC",
+      "canal": "IA y agentes",
+      "contexto": "Anvil, la app que armé para medir el rendimiento real de mi PC — Un post del Log de devsChile sobre IA local: cómo el motor Strata reparte un modelo entre tarjeta de video, RAM y disco para correr uno de 763 mil millones de parámetros en un PC común, y las reglas que sigue el autor para medir velocidad con datos y no…",
+      "tags": [
+        "devschile",
+        "ia",
+        "hardware",
+        "lectura"
+      ]
+    },
+    {
+      "url": "https://anvil.neorgon.com/",
+      "titulo": "Anvil",
+      "canal": "IA y agentes",
+      "contexto": "Anvil, la app que armé para medir el rendimiento real de mi PC — Un post del Log de devsChile sobre IA local: cómo el motor Strata reparte un modelo entre tarjeta de video, RAM y disco para correr uno de 763 mil millones de parámetros en un PC común, y las reglas que sigue el autor para medir velocidad con datos y no…",
+      "tags": [
+        "ia",
+        "open-source",
+        "herramientas"
+      ]
+    },
+    {
       "url": "https://garo-lang.interjectedfuture.com/",
       "titulo": "Garo: un lenguaje orientado a arreglos con operadores compuestos",
       "canal": "Desarrollo y frontend",
