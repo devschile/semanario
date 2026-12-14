@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { mkdtemp, mkdir, cp, readFile, rm } from 'node:fs/promises';
+import { mkdtemp, mkdir, cp, readFile, rm, writeFile } from 'node:fs/promises';
 import { execFile } from 'node:child_process';
 import { promisify } from 'node:util';
 import os from 'node:os';
@@ -76,6 +76,37 @@ test('generar_correo: arma el correo v2 con asunto, assets y links medibles', as
   assert.ok(!texto.includes('**'), 'la versión texto no debe llevar markdown');
   assert.match(texto, /LO MÁS COMENTADO/);
   assert.match(texto, /Nos leemos la próxima semana\./);
+
+  await rm(raiz, { recursive: true, force: true });
+});
+
+test('generar_correo: la tarjeta de cierre dibuja su imagen solo si el JSON la declara', async () => {
+  const { raiz, destino } = await generar('generar_correo.mjs');
+  const jsonPath = path.join(destino, 'propuesta.json');
+  const datos = JSON.parse(await readFile(jsonPath, 'utf8'));
+
+  // Sin «imagen»: la tarjeta de cierre no lleva <img> (comportamiento histórico).
+  const htmlSin = await readFile(path.join(destino, 'newsletter.html'), 'utf8');
+  const cierreSin = htmlSin.split('Dr. M. Barros Borgoño 71')[0].split('<h3 style="margin:7px 0 0 0;').pop();
+  assert.ok(cierreSin.length > 0, 'no se encontró la tarjeta de cierre');
+  assert.ok(!cierreSin.includes('<img'), 'la tarjeta de cierre sin «imagen» no debe llevar imagen');
+
+  // Con «imagen»: aparece el asset de producción, linkeado a la URL del proyecto y con su alt.
+  const imagen = 'assets-propuesta/logo.png';
+  datos.cierre.proyecto.imagen = imagen;
+  datos.cierre.proyecto.imagen_alt = 'Alt de prueba del cierre';
+  await writeFile(jsonPath, JSON.stringify(datos));
+  await correr(process.execPath, [path.join(raizRepo, 'scripts', 'generar_correo.mjs'), FECHA], {
+    env: { ...process.env, SEMANARIO_ROOT: raiz, ASSETS_BASE: '' },
+  });
+  const htmlCon = await readFile(path.join(destino, 'newsletter.html'), 'utf8');
+  const src = `https://semanario.devschile.cl/newsletter/${FECHA}/${imagen}`;
+  const escapado = s => s.replace(/[.*+?^${}()|[\]\\/]/g, '\\$&');
+  const img = htmlCon.match(new RegExp(`<a href="https://showcase\\.devschile\\.cl/\\?utm_source=semanario_devschile"[^>]*><img src="${escapado(src)}"[^>]*alt="Alt de prueba del cierre"`));
+  assert.ok(img, 'la tarjeta de cierre no dibujó la imagen declarada');
+  // El correo ya regenerado sigue completo: marcadores de pie y sin {{...}}.
+  assert.ok(htmlCon.includes('<!--VER_HTML-->'));
+  assert.doesNotMatch(htmlCon, /{{[A-Z_]+}}/);
 
   await rm(raiz, { recursive: true, force: true });
 });

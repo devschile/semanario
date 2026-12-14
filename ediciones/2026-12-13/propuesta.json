@@ -16,35 +16,40 @@
       "url": "https://tornikeo.com/do-ai-bots-read-llms-txt-markdown-mcp/",
       "descripcion": "Un experimento de **14 días** con 87.381 invocaciones miró qué formatos de descubrimiento usan realmente los bots. Los crawlers de búsqueda como Googlebot se quedan **solo con el HTML**, los **alternates en Markdown** sí los siguen ClaudeBot, ExaSearchBot y Applebot, y el **llms.txt** lo leen los agentes en vivo (ChatGPT-User, Claude-User, ExaUser). Para publicar, **curl le ganó 196 a 1 al MCP**.",
       "tema": "IA y agentes",
-      "por": "jorgeepunan"
+      "por": "jorgeepunan",
+      "imagen": "assets-propuesta/llms-thumb.jpg"
     },
     {
       "titulo": "Earth 64: cualquier lugar de la Tierra como nivel de Super Mario 64",
       "url": "https://supermochi64.github.io/earth64/",
       "descripcion": "Elige una zona en el mapa y la app construye sus calles, árboles y terreno en un **ROM de Super Mario 64** que corre en el navegador. Pide subir tu propia copia del juego: la app solo agrega el nivel.",
       "tema": "Juegos",
-      "por": "livercake"
+      "por": "livercake",
+      "imagen": "assets-propuesta/earth64-thumb.png"
     },
     {
       "titulo": "Alien Metal, de King Gizzard & The Lizard Wizard",
       "url": "https://kinggizzard.bandcamp.com/album/alien-metal",
       "descripcion": "La banda cambió de registro y sacó un disco **electrónico**, hecho con **sintetizadores modulares**. Originalmente iba a ser un lanzamiento doble junto a *Entropy*.",
       "tema": "Música",
-      "por": "livercake"
+      "por": "livercake",
+      "imagen": "assets-propuesta/alien-metal-thumb.jpg"
     },
     {
       "titulo": "Frank Miller, historietista detrás de Batman: The Dark Knight Returns y Sin City, muere a los 69 años",
       "url": "https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/",
       "descripcion": "El escritor y dibujante detrás de **Daredevil: Born Again**, **Batman: Year One** y **300** revolucionó el cómic con un estilo que marcó a toda una generación de lectores.",
       "tema": "Cultura",
-      "por": "carlo"
+      "por": "carlo",
+      "imagen": "assets-propuesta/frank-miller-thumb.jpg"
     },
     {
       "titulo": "Spotify recortará el 5% de su personal y anticipa más reducciones en 2027",
       "url": "https://www.cnbc.com/2026/12/09/spotify-layoff-workforce-job-cuts.html",
       "descripcion": "Spotify **reducirá cerca del 5%** de su personal como parte de una reorganización que podría traer más recortes el próximo año. En Alemania y Países Bajos los cambios pasan por consulta a los **workers council**.",
       "tema": "Trabajo e industria",
-      "por": "janogonzalez"
+      "por": "janogonzalez",
+      "imagen": "assets-propuesta/spotify-thumb.jpg"
     }
   ],
   "proyectos": {
@@ -56,6 +61,7 @@
         "url": "https://www.dasgeorg.cc/md/",
         "descripcion": "Un **editor de Markdown nativo para macOS**, liviano: se formatea mientras escribes, con Quick Look y **sin telemetría**. Los archivos quedan como `.md` planos.",
         "por": "jorgeepunan",
+        "imagen": "assets-propuesta/georg-md-thumb.jpg",
         "cta": "Conocer Georg md →"
       }
     ]
@@ -70,14 +76,6 @@
           "por": "arveja",
           "links": [
             { "texto": "alibaba/open-code-review en GitHub", "url": "https://github.com/alibaba/open-code-review" }
-          ]
-        },
-        {
-          "titulo": "Georg port: los servidores locales que tus agentes dejaron corriendo",
-          "descripcion": "Una **app nativa para macOS** de menos de 2 MB que lista cada proceso escuchando en un puerto, agrupado por proyecto, e indica **qué tan seguro es cerrarlo**. Firma y notarizada por Apple, hecha por un miembro de la comunidad.",
-          "por": "jorgeepunan",
-          "links": [
-            { "texto": "Georg port", "url": "https://www.dasgeorg.cc/port/" }
           ]
         },
         {
@@ -209,11 +207,13 @@
   "cierre": {
     "texto": "Que el próximo commit venga con contexto y sin sorpresas.",
     "proyecto": {
-      "etiqueta": "Proyecto devsChile",
-      "titulo": "ShowCase",
-      "descripcion": "El escaparate de los proyectos de la comunidad: páginas, apps y experimentos hechos acá. Si tienes algo que mostrar, este es el lugar.",
-      "url": "https://showcase.devschile.cl/",
-      "cta": "Ver proyectos →"
+      "etiqueta": "Regalo de Navidad devsChile",
+      "titulo": "Tienda devsChile",
+      "descripcion": "Stickers, chapitas, tazones, imanes y el **kit swag** con su pato de goma, con **envío a domicilio** o retiro. Hay productos en oferta y **descuento para miembros Gold** de devsChile, y en preventa la tabla de madera nativa hecha a mano junto a VC Taller.",
+      "url": "https://tienda.devschile.cl/",
+      "cta": "Comprar en la tienda →",
+      "imagen": "assets-propuesta/tienda-navidad.jpg",
+      "imagen_alt": "Ilustración de regalos de Navidad junto a un carrito de despacho a domicilio"
     }
   }
 }

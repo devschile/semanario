@@ -9,7 +9,7 @@
 
 La conversación más larga de la semana partió preguntando si alguien quiere **alejarse del desarrollo web** y derivó en qué hace hoy quien trabaja con agentes: se habló de sistemas embebidos y ciberseguridad como caminos posibles, y de cómo el rol ahora mezcla producto, soporte y DevOps. En herramientas, el **review de código con IA** tuvo su propia discusión: una opción open source de Alibaba se comparó con CodeRabbit en costo y tokens. En la industria, **Spotify anunció un recorte del 5%** de su personal y la conversación se fue a cómo funcionan los *workers council* en Alemania frente a los sindicatos locales.
 
-**20 links · 5 temas · 238 pegas nuevas**
+**19 links · 5 temas · 238 pegas nuevas**
 
 ## Lo más comentado
 
@@ -28,7 +28,6 @@ Lo que se está construyendo acá. Cada semana elegimos uno o dos desde los issu
 ## IA y agentes
 
 - **[Open Code Review: review de código open source de Alibaba](https://github.com/alibaba/open-code-review)** — Una herramienta de **arquitectura híbrida** —pipelines deterministas más un agente LLM— que entrega comentarios por línea. En el hilo la compararon con CodeRabbit: según se citó, usa **cerca de un noveno de los tokens** de un agente general, a costa de encontrar menos problemas, y para algunos resultó más barato pagar un servicio que mantener la infraestructura propia. · compartido por `arveja`
-- **[Georg port: los servidores locales que tus agentes dejaron corriendo](https://www.dasgeorg.cc/port/)** — Una **app nativa para macOS** de menos de 2 MB que lista cada proceso escuchando en un puerto, agrupado por proyecto, e indica **qué tan seguro es cerrarlo**. Firma y notarizada por Apple, hecha por un miembro de la comunidad. · compartido por `jorgeepunan`
 - **[All Code Is Slop (Except Mine)](https://www.youtube.com/watch?v=O_zcc6Xl12g)** — Una charla sobre lo que cuesta **entender código que no pasó por tus manos** y sobre cómo mantener el criterio propio cuando el que escribe es un agente. · compartido por `arveja`
 - **[Curso de agentes de IA de Hugging Face](https://huggingface.co/learn/agents-course/unit0/introduction)** — Un curso **gratis** para aprender a construir agentes, desde la introducción hasta frameworks como smolagents y LangGraph, con una unidad extra de **observabilidad y evaluación** y un proyecto final con certificación. · compartido por `carlo`
 
@@ -70,4 +69,4 @@ La semana cerró con **238 pegas nuevas** publicadas en pegas.devschile.cl: **87
 
 > Que el próximo commit venga con contexto y sin sorpresas.
 
-**Proyecto devsChile — ShowCase:** El escaparate de los proyectos de la comunidad: páginas, apps y experimentos hechos acá. Si tienes algo que mostrar, este es el lugar. · [Ver proyectos →](https://showcase.devschile.cl/)
+**Regalo de Navidad devsChile — Tienda devsChile:** Stickers, chapitas, tazones, imanes y el **kit swag** con su pato de goma, con **envío a domicilio** o retiro. Hay productos en oferta y **descuento para miembros Gold** de devsChile, y en preventa la tabla de madera nativa hecha a mano junto a VC Taller. · [Comprar en la tienda →](https://tienda.devschile.cl/)

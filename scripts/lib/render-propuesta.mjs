@@ -240,12 +240,13 @@ function bloquePegas(pegas) {
             </table>`;
 }
 
-function bloqueProyectoCierre(proyectoData) {
+function bloqueProyectoCierre(proyectoData, asset) {
   if (!proyectoData) return '';
   return `
             <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="border:1px solid ${BORDE};border-radius:8px;">
               <tr>
                 <td style="padding:16px 18px;">
+                  ${proyectoData.imagen ? `<a href="${escapar(proyectoData.url)}" style="text-decoration:none;display:block;margin:-4px -2px 14px -2px;"><img src="${escapar(asset(proyectoData.imagen))}" alt="${escapar(proyectoData.imagen_alt ?? proyectoData.titulo)}" width="508" style="display:block;width:100%;max-width:508px;height:auto;border:1px solid ${BORDE};border-radius:6px;"></a>` : ''}
                   <p style="margin:0;font-family:${MONO};font-size:10px;letter-spacing:0.08em;text-transform:uppercase;color:#7A7688;font-weight:700;">${escapar(proyectoData.etiqueta)}</p>
                   <h3 style="margin:7px 0 0 0;font-family:${FONT};font-size:18px;font-weight:800;letter-spacing:-0.02em;color:${TINTA};">${escapar(proyectoData.titulo)}</h3>
                   <p style="margin:6px 0 0 0;font-family:${FONT};font-size:14px;line-height:1.6;color:${SUAVE};">${formato(proyectoData.descripcion)}</p>
@@ -405,7 +406,7 @@ export async function renderPropuesta({ fecha, modo = 'web', raiz, siteUrl, asse
     '{{COMPACTOS}}': bloqueCompactos(datos.compactos),
     '{{PEGAS}}': bloquePegas(datos.pegas),
     '{{CIERRE}}': escapar(datos.cierre?.texto ?? ''),
-    '{{PROYECTO}}': bloqueProyectoCierre(datos.cierre?.proyecto),
+    '{{PROYECTO}}': bloqueProyectoCierre(datos.cierre?.proyecto, asset),
     '{{FOOTER_LINKS}}': footerLinks,
   };
 

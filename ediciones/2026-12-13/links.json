@@ -1,0 +1,219 @@
+{
+  "edicion": "2026-12-13",
+  "links": [
+    {
+      "url": "https://tornikeo.com/do-ai-bots-read-llms-txt-markdown-mcp/",
+      "titulo": "¿Leen los bots de IA el llms.txt, los alternates en Markdown, el SKILL.md o el MCP?",
+      "canal": "Lo más comentado",
+      "contexto": "¿Leen los bots de IA el llms.txt, los alternates en Markdown, el SKILL.md o el MCP? — Un experimento de 14 días con 87.381 invocaciones miró qué formatos de descubrimiento usan realmente los bots. Los crawlers de búsqueda como Googlebot se quedan solo con el HTML, los alternates en Markdown sí los siguen ClaudeBot, Ex…",
+      "tags": [
+        "ia",
+        "agentes",
+        "frontend"
+      ]
+    },
+    {
+      "url": "https://supermochi64.github.io/earth64/",
+      "titulo": "Earth 64: cualquier lugar de la Tierra como nivel de Super Mario 64",
+      "canal": "Lo más comentado",
+      "contexto": "Earth 64: cualquier lugar de la Tierra como nivel de Super Mario 64 — Elige una zona en el mapa y la app construye sus calles, árboles y terreno en un ROM de Super Mario 64 que corre en el navegador. Pide subir tu propia copia del juego: la app solo agrega el nivel. · compartido por livercake",
+      "tags": [
+        "juegos",
+        "retro",
+        "open-source"
+      ]
+    },
+    {
+      "url": "https://kinggizzard.bandcamp.com/album/alien-metal",
+      "titulo": "Alien Metal, de King Gizzard & The Lizard Wizard",
+      "canal": "Lo más comentado",
+      "contexto": "Alien Metal, de King Gizzard & The Lizard Wizard — La banda cambió de registro y sacó un disco electrónico, hecho con sintetizadores modulares. Originalmente iba a ser un lanzamiento doble junto a Entropy. · compartido por livercake",
+      "tags": [
+        "musica"
+      ]
+    },
+    {
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/",
+      "titulo": "Frank Miller, historietista detrás de Batman: The Dark Knight Returns y Sin City, muere a los 69 años",
+      "canal": "Lo más comentado",
+      "contexto": "Frank Miller, historietista detrás de Batman: The Dark Knight Returns y Sin City, muere a los 69 años — El escritor y dibujante detrás de Daredevil: Born Again, Batman: Year One y 300 revolucionó el cómic con un estilo que marcó a toda una generación de lectores. · compartido por carlo",
+      "tags": [
+        "noticias"
+      ]
+    },
+    {
+      "url": "https://www.cnbc.com/2026/12/09/spotify-layoff-workforce-job-cuts.html",
+      "titulo": "Spotify recortará el 5% de su personal y anticipa más reducciones en 2027",
+      "canal": "Lo más comentado",
+      "contexto": "Spotify recortará el 5% de su personal y anticipa más reducciones en 2027 — Spotify reducirá cerca del 5% de su personal como parte de una reorganización que podría traer más recortes el próximo año. En Alemania y Países Bajos los cambios pasan por consulta a los workers council. · compartido por janogonzalez",
+      "tags": [
+        "noticias",
+        "carrera"
+      ]
+    },
+    {
+      "url": "https://www.dasgeorg.cc/md/",
+      "titulo": "Georg md",
+      "canal": "Proyectos de la comunidad",
+      "contexto": "Georg md — Un editor de Markdown nativo para macOS, liviano: se formatea mientras escribes, con Quick Look y sin telemetría. Los archivos quedan como .md planos. · compartido por jorgeepunan",
+      "tags": [
+        "herramientas",
+        "devschile"
+      ]
+    },
+    {
+      "url": "https://github.com/alibaba/open-code-review",
+      "titulo": "Open Code Review: review de código open source de Alibaba",
+      "canal": "IA y agentes",
+      "contexto": "Open Code Review: review de código open source de Alibaba — Una herramienta de arquitectura híbrida —pipelines deterministas más un agente LLM— que entrega comentarios por línea. En el hilo la compararon con CodeRabbit: según se citó, usa cerca de un noveno de los tokens de un agente general, a costa de encontrar meno…",
+      "tags": [
+        "ia",
+        "open-source",
+        "herramientas"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=O_zcc6Xl12g",
+      "titulo": "All Code Is Slop (Except Mine)",
+      "canal": "IA y agentes",
+      "contexto": "All Code Is Slop (Except Mine) — Una charla sobre lo que cuesta entender código que no pasó por tus manos y sobre cómo mantener el criterio propio cuando el que escribe es un agente. · compartido por arveja",
+      "tags": [
+        "video",
+        "ia",
+        "carrera"
+      ]
+    },
+    {
+      "url": "https://huggingface.co/learn/agents-course/unit0/introduction",
+      "titulo": "Curso de agentes de IA de Hugging Face",
+      "canal": "IA y agentes",
+      "contexto": "Curso de agentes de IA de Hugging Face — Un curso gratis para aprender a construir agentes, desde la introducción hasta frameworks como smolagents y LangGraph, con una unidad extra de observabilidad y evaluación y un proyecto final con certificación. · compartido por carlo",
+      "tags": [
+        "aprendizaje",
+        "agentes"
+      ]
+    },
+    {
+      "url": "https://garo-lang.interjectedfuture.com/",
+      "titulo": "Garo: un lenguaje orientado a arreglos con operadores compuestos",
+      "canal": "Desarrollo y frontend",
+      "contexto": "Garo: un lenguaje orientado a arreglos con operadores compuestos — Cada operador es una sílaba armada a partir de lo que hace, sobre qué corre y cómo termina. Se puede probar en el navegador. · compartido por janogonzalez",
+      "tags": [
+        "lenguajes"
+      ]
+    },
+    {
+      "url": "https://www.materia-ui.com/",
+      "titulo": "Materia UI: la interfaz de Final Fantasy VII para React",
+      "canal": "Desarrollo y frontend",
+      "contexto": "Materia UI: la interfaz de Final Fantasy VII para React — 45 componentes pixel-perfect de Final Fantasy VII, 6 temas de color de las ventanas clásicas y los efectos de sonido del menú incluidos. · compartido por camilorivera86",
+      "tags": [
+        "frontend",
+        "diseno"
+      ]
+    },
+    {
+      "url": "https://jiggicons.com/",
+      "titulo": "Jiggicons: más de 6.000 íconos animados con sonido espacial",
+      "canal": "Desarrollo y frontend",
+      "contexto": "Jiggicons: más de 6.000 íconos animados con sonido espacial — Íconos que se mueven y suenan como lo que representan, con audio espacial. Pago único, sin suscripción. · compartido por jorgeepunan",
+      "tags": [
+        "diseno",
+        "frontend"
+      ]
+    },
+    {
+      "url": "https://store.steampowered.com/app/5249200/Caves_of_Qud_Diaspora/",
+      "titulo": "Caves of Qud: Diaspora, la primera expansión de Caves of Qud",
+      "canal": "Juegos",
+      "contexto": "Caves of Qud: Diaspora, la primera expansión de Caves of Qud — Juega como planta o animal mutado con nuevas mutaciones, criaturas, objetos y caravanas nómades. En el canal la compararon con el modo aventura de Dwarf Fortress, pero con historia propia. · compartido por gmq",
+      "tags": [
+        "juegos"
+      ]
+    },
+    {
+      "url": "https://www.codepath.org/claude-corps",
+      "titulo": "Claude Corps: un fellowship pagado de Anthropic y CodePath para construir IA en organizaciones sin fines de lucro",
+      "canal": "Trabajo e industria",
+      "contexto": "Claude Corps: un fellowship pagado de Anthropic y CodePath para construir IA en organizaciones sin fines de lucro — Un programa de 12 meses, a tiempo completo y con un sueldo de 85.000 dólares, para construir herramientas de IA dentro de una organización sin fines de lucro en Estados Unidos. No exige título ni experie…",
+      "tags": [
+        "aprendizaje",
+        "carrera",
+        "ia"
+      ]
+    },
+    {
+      "url": "https://savemoney.cl/",
+      "titulo": "SaveMoney: IA para finanzas personales, y la duda de conectar el banco",
+      "canal": "Trabajo e industria",
+      "contexto": "SaveMoney: IA para finanzas personales, y la duda de conectar el banco — Organiza las finanzas conectando el banco o contándole los gastos a una asistente en la app. La conversación se inclinó por no entregar credenciales a servicios de terceros: una persona contó que lo usa solo para buscar descuentos, sin cuentas vi…",
+      "tags": [
+        "finanzas",
+        "chile",
+        "ia"
+      ]
+    },
+    {
+      "url": "https://www.anthropic.com/news/claude-frontier-academy",
+      "titulo": "Claude Frontier Academy: la academia de Anthropic para formar 10.000 ingenieros",
+      "canal": "Comunidad",
+      "contexto": "Claude Frontier Academy: la academia de Anthropic para formar 10.000 ingenieros — Un programa presencial de varios días en San Francisco, Nueva York y Londres, seguido de una residencia de 12 semanas. Anthropic invierte 100 millones de dólares para formar a 10.000 ingenieros hasta fines de 2027. La participación es po…",
+      "tags": [
+        "ia",
+        "noticias",
+        "aprendizaje"
+      ]
+    },
+    {
+      "url": "https://openrouter.ai/state-of-ai/2026",
+      "titulo": "State of AI 2026, el estudio de OpenRouter",
+      "canal": "También sonaron",
+      "contexto": "State of AI 2026, el estudio de OpenRouter",
+      "tags": [
+        "ia",
+        "datos"
+      ]
+    },
+    {
+      "url": "https://github.com/cursor/plugins/tree/main/pstack",
+      "titulo": "pstack, el set de skills que usa a diario un ingeniero de Cursor",
+      "canal": "También sonaron",
+      "contexto": "pstack, el set de skills que usa a diario un ingeniero de Cursor",
+      "tags": [
+        "agentes",
+        "herramientas"
+      ]
+    },
+    {
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "titulo": "GPT-6.3 Astra, el nuevo modelo insignia de OpenAI",
+      "canal": "También sonaron",
+      "contexto": "GPT-6.3 Astra, el nuevo modelo insignia de OpenAI",
+      "tags": [
+        "ia",
+        "noticias"
+      ]
+    },
+    {
+      "url": "https://www.getonbrd.com/empleos/desarrollo-mobile/senior-backend-engineer-kotlin-real-time-market-data-scanz-remote",
+      "titulo": "Senior Back-end Engineer (Kotlin), Real Time Market Data",
+      "canal": "#trabajos",
+      "contexto": "Senior Back-end Engineer (Kotlin), Real Time Market Data · Scanz · remoto · USD 4.500–6.000/mes",
+      "tags": [
+        "pegas",
+        "backend"
+      ]
+    },
+    {
+      "url": "https://www.getonbrd.com/empleos/programacion/ingeniero-backend-tazki-santiago",
+      "titulo": "Ingeniero Back-end",
+      "canal": "#trabajos",
+      "contexto": "Ingeniero Back-end · Tazki · Santiago · USD 2.900–3.900/mes",
+      "tags": [
+        "pegas",
+        "backend",
+        "chile"
+      ]
+    }
+  ]
+}
