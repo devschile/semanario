@@ -16,35 +16,40 @@
       "url": "https://loica.design/",
       "descripcion": "Una herramienta para el navegador que dibuja **planos de casas y cocinas**, los muestra en **3D**, genera renders con IA y arma las láminas. En el hilo pidieron feedback a la comunidad y aclararon que habrá **plan free** y que la **beta cerrada** llega a mediados de enero.",
       "tema": "Diseño y frontend",
-      "por": "dsegoviaolivares"
+      "por": "dsegoviaolivares",
+      "imagen": "assets-propuesta/loica-thumb.jpg"
     },
     {
       "titulo": "PeachSim: simulador de iOS y Android en el navegador",
       "url": "https://x.com/natebirdman/status/2132528755088482614",
       "descripcion": "Un simulador **clean-room de iOS y Android** que corre en el navegador: apps en Swift, Objective-C, React Native y Compose, con UIKit y SwiftUI, a **120 fps** según su autor. En el hilo la decepción fue que pide **cuenta y API key** en vez de llegar y bajar.",
       "tema": "Desarrollo",
-      "por": "gmq"
+      "por": "gmq",
+      "imagen": "assets-propuesta/peachsim-thumb.jpg"
     },
     {
       "titulo": "Ado estrena su cover de La Gata Bajo la Lluvia",
       "url": "https://www.youtube.com/watch?v=ejeFP2Elz-s",
       "descripcion": "La cantante japonesa **Ado** publicó su versión de *La Gata Bajo la Lluvia*; el video completo salió después del teaser que se compartió en el canal. En el hilo algunos pidieron que estos covers fueran en japonés.",
       "tema": "Música",
-      "por": "janogonzalez"
+      "por": "janogonzalez",
+      "imagen": "assets-propuesta/ado-thumb.jpg"
     },
     {
       "titulo": "Deel lanza un servicio para gestionar despidos internacionales",
       "url": "https://x.com/Bouazizalex/status/2133172550318371026",
       "descripcion": "Deel anunció un producto para **terminaciones de contrato** entre países: según su CEO, la empresa ya maneja más de **10.000 despidos al año** y ahora los ofrece como servicio. En el canal lo bautizaron *layoff as a service*.",
       "tema": "Trabajo e industria",
-      "por": "ditt0"
+      "por": "ditt0",
+      "imagen": "assets-propuesta/deel-thumb.jpg"
     },
     {
       "titulo": "Antigravity ahora funciona con cuentas de Google Workspace",
       "url": "https://x.com/_mohansolo/status/2132978458607411581",
       "descripcion": "**Antigravity**, el entorno de agentes de Google, abre las **cuentas de Google Workspace** sin configurar Google Cloud: con un plan **Gemini Team** o pago por uso los admins habilitan equipos en minutos. En el hilo la duda fue darle la cuenta corporativa y el miedo a que la baneen.",
       "tema": "IA y agentes",
-      "por": "hector"
+      "por": "hector",
+      "imagen": "assets-propuesta/antigravity-thumb.jpg"
     }
   ],
   "proyectos": {
@@ -56,6 +61,7 @@
         "url": "https://showcase.devschile.cl/proyectos/boki/",
         "descripcion": "Para devs, creadores y freelancers que cobran en **dólares**: registras el pago y Boki emite tu **boleta de honorarios** sin tener que entrar al SII. Tus pagos y tus boletas, en un solo lugar.",
         "por": "nicolasgomezespejo",
+        "imagen": "assets-propuesta/boki-thumb.png",
         "cta": "Conocer Boki →"
       }
     ]
