@@ -25,6 +25,7 @@ Un post del Log de devsChile sobre trabajar en una empresa de Estados Unidos sin
   compartido por alvaroveliz
 
 PROYECTOS DE LA COMUNIDAD
+¿Tienes un proyecto? Déjalo como issue en GitHub → https://github.com/devschile/semanario/issues/new
 · Boki — Para devs, creadores y freelancers que cobran en dólares: registras el pago y Boki emite tu boleta de honorarios sin tener que entrar al SII. Tus pagos y tus boletas, en un solo lugar.
   https://showcase.devschile.cl/proyectos/boki/
   compartido por nicolasgomezespejo

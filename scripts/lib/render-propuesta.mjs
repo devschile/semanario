@@ -144,7 +144,7 @@ function bloqueProyectos(proyectos, asset) {
         <tr>
           <td style="padding:26px 28px 0 28px;">
             <h2 style="margin:0 0 2px 0;font-family:${FONT};font-size:20px;font-weight:800;letter-spacing:-0.02em;color:${TINTA};"><span style="border-bottom:3px solid ${LINEA};padding-bottom:4px;">${escapar(proyectos.titulo)}</span></h2>
-            <p style="margin:12px 0 0 0;font-family:${FONT};font-size:13px;line-height:1.6;color:${SUAVE};">${escapar(proyectos.intro)}</p>
+            <p style="margin:12px 0 0 0;font-family:${FONT};font-size:13px;line-height:1.6;color:${SUAVE};">${escapar(proyectos.intro)}${proyectos.invite ? ` <a href="${escapar(proyectos.invite.url)}" style="color:${ACENTO};font-weight:600;text-decoration:none;">${escapar(proyectos.invite.texto)}</a>` : ''}</p>
             ${proyectos.items.map(p => `
             <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin:14px 0 0 0;background-color:#F2FBF9;border:1px solid #CBEAE4;border-radius:8px;">
               <tr>
@@ -310,6 +310,7 @@ export function textoPlano(datos, { fecha, numero } = {}) {
   }
   if (datos.proyectos) {
     lineas.push('', datos.proyectos.titulo.toUpperCase());
+    if (datos.proyectos.invite) lineas.push(`${datos.proyectos.invite.texto} ${datos.proyectos.invite.url}`);
     for (const p of datos.proyectos.items) {
       lineas.push(`· ${sinFormato(p.titulo)} — ${sinFormato(p.descripcion)}`, `  ${p.url}`);
       if (p.por) lineas.push(`  compartido por ${p.por}`);

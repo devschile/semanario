@@ -69,7 +69,10 @@ const salida = [
 
 if (datos.proyectos?.items?.length) {
   salida.push('## Proyectos de la comunidad', '');
-  if (datos.proyectos.intro) salida.push(datos.proyectos.intro, '');
+  if (datos.proyectos.intro) {
+    const inv = datos.proyectos.invite ? ` [${datos.proyectos.invite.texto}](${datos.proyectos.invite.url})` : '';
+    salida.push(`${datos.proyectos.intro}${inv}`, '');
+  }
   for (const p of datos.proyectos.items) {
     salida.push(`- **[${p.titulo}](${p.url})** — ${p.descripcion}${atribucion(p.por)}`);
   }

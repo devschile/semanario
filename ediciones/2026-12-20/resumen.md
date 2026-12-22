@@ -20,7 +20,7 @@ La conversación más larga de la semana fue sobre **entrevistas de AI engineeri
 
 ## Proyectos de la comunidad
 
-Lo que se está construyendo acá. Cada semana elegimos uno o dos desde los issues del repositorio.
+Lo que se está construyendo acá. Cada semana elegimos uno o dos desde los issues del repositorio. [¿Tienes un proyecto? Déjalo como issue en GitHub →](https://github.com/devschile/semanario/issues/new)
 
 - **[Boki](https://showcase.devschile.cl/proyectos/boki/)** — Para devs, creadores y freelancers que cobran en **dólares**: registras el pago y Boki emite tu **boleta de honorarios** sin tener que entrar al SII. Tus pagos y tus boletas, en un solo lugar. · compartido por `nicolasgomezespejo`
 

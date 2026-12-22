@@ -47,6 +47,7 @@
   "proyectos": {
     "titulo": "Proyectos de la comunidad",
     "intro": "Lo que se está construyendo acá. Cada semana elegimos uno o dos desde los issues del repositorio.",
+    "invite": { "texto": "¿Tienes un proyecto? Déjalo como issue en GitHub →", "url": "https://github.com/devschile/semanario/issues/new" },
     "items": [
       {
         "titulo": "Boki",
