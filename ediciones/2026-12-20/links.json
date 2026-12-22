@@ -2,18 +2,6 @@
   "edicion": "2026-12-20",
   "links": [
     {
-      "url": "https://loica.design/",
-      "titulo": "Loica: planos, 3D, renders con IA y láminas en el navegador",
-      "canal": "Lo más comentado",
-      "contexto": "Loica: planos, 3D, renders con IA y láminas en el navegador — Una herramienta para el navegador que dibuja planos de casas y cocinas, los muestra en 3D, genera renders con IA y arma las láminas. En el hilo pidieron feedback a la comunidad y aclararon que habrá plan free y que la beta cerrada llega a mediados de enero.…",
-      "tags": [
-        "diseno",
-        "ia",
-        "frontend",
-        "devschile"
-      ]
-    },
-    {
       "url": "https://x.com/natebirdman/status/2132528755088482614",
       "titulo": "PeachSim: simulador de iOS y Android en el navegador",
       "canal": "Lo más comentado",
@@ -21,26 +9,6 @@
       "tags": [
         "mobile",
         "herramientas"
-      ]
-    },
-    {
-      "url": "https://www.youtube.com/watch?v=ejeFP2Elz-s",
-      "titulo": "Ado estrena su cover de La Gata Bajo la Lluvia",
-      "canal": "Lo más comentado",
-      "contexto": "Ado estrena su cover de La Gata Bajo la Lluvia — La cantante japonesa Ado publicó su versión de La Gata Bajo la Lluvia; el video completo salió después del teaser que se compartió en el canal. En el hilo algunos pidieron que estos covers fueran en japonés. · compartido por janogonzalez",
-      "tags": [
-        "musica",
-        "video"
-      ]
-    },
-    {
-      "url": "https://x.com/Bouazizalex/status/2133172550318371026",
-      "titulo": "Deel lanza un servicio para gestionar despidos internacionales",
-      "canal": "Lo más comentado",
-      "contexto": "Deel lanza un servicio para gestionar despidos internacionales — Deel anunció un producto para terminaciones de contrato entre países: según su CEO, la empresa ya maneja más de 10.000 despidos al año y ahora los ofrece como servicio. En el canal lo bautizaron layoff as a service. · compartido por ditt0",
-      "tags": [
-        "noticias",
-        "carrera"
       ]
     },
     {
@@ -55,6 +23,26 @@
       ]
     },
     {
+      "url": "https://www.aidaddy.tech/",
+      "titulo": "AI Daddy: banco de preguntas para entrevistas de AI system design",
+      "canal": "Lo más comentado",
+      "contexto": "AI Daddy: banco de preguntas para entrevistas de AI system design — Un sitio con 130 capítulos gratis sobre RAG, agentes, evals e inferencia a escala, pensado para quienes se preparan para entrevistas de AI system design; trae banco de preguntas y casos de estudio. · compartido por janogonzalez",
+      "tags": [
+        "ia",
+        "aprendizaje",
+        "carrera"
+      ]
+    },
+    {
+      "url": "https://vivaldi.com/es/",
+      "titulo": "Navegadores para reemplazar a Arc: Vivaldi, Zen, Helium y Ardía",
+      "canal": "Lo más comentado",
+      "contexto": "Navegadores para reemplazar a Arc: Vivaldi, Zen, Helium y Ardía — Con Arc fuera de juego, el canal armó su lista de reemplazos: Zen y Vivaldi como los más nombrados, Helium (Chromium sin servicios de Google) para quien quiere seguir en la órbita de Chrome, y Ardía —open source, con barra lateral colapsable y vistas di…",
+      "tags": [
+        "herramientas"
+      ]
+    },
+    {
       "url": "https://showcase.devschile.cl/proyectos/boki/",
       "titulo": "Boki",
       "canal": "Proyectos de la comunidad",
@@ -63,6 +51,18 @@
         "devschile",
         "finanzas",
         "chile"
+      ]
+    },
+    {
+      "url": "https://log.devschile.cl/yes-sure-con-cara-de-psyduck/",
+      "titulo": "Yes, sure (con cara de Psyduck): trabajar en EE.UU. sin dominar el inglés",
+      "canal": "Comunidad",
+      "contexto": "Yes, sure (con cara de Psyduck): trabajar en EE.UU. sin dominar el inglés — Un post del Log de devsChile sobre trabajar en una empresa de Estados Unidos sin dominar el inglés: el «yes, sure» que compromete sin entender, el fit cultural, el tono, hablar lento y el spanglish sin culpa. Trae un glosario de supervivencia…",
+      "tags": [
+        "devschile",
+        "carrera",
+        "aprendizaje",
+        "lectura"
       ]
     },
     {
@@ -129,39 +129,6 @@
       ]
     },
     {
-      "url": "https://www.dasgeorg.cc/port/",
-      "titulo": "Georg port: cierra los servidores locales que dejaron tus agentes",
-      "canal": "IA y agentes",
-      "contexto": "Georg port: cierra los servidores locales que dejaron tus agentes — Los servidores locales que tus agentes dejaron corriendo: una app nativa para macOS de menos de 2 MB que lista cada proceso escuchando en un puerto, agrupado por proyecto, e indica qué tan seguro es cerrarlo. Firmada y notarizada por Apple, hecha por…",
-      "tags": [
-        "herramientas",
-        "agentes",
-        "devschile"
-      ]
-    },
-    {
-      "url": "https://www.aidaddy.tech/",
-      "titulo": "AI Daddy: banco de preguntas para entrevistas de AI system design",
-      "canal": "IA y agentes",
-      "contexto": "AI Daddy: banco de preguntas para entrevistas de AI system design — Un sitio con 130 capítulos gratis sobre RAG, agentes, evals e inferencia a escala, pensado para quienes se preparan para entrevistas de AI system design; trae banco de preguntas y casos de estudio. · compartido por janogonzalez · Banco de preguntas",
-      "tags": [
-        "ia",
-        "aprendizaje",
-        "carrera"
-      ]
-    },
-    {
-      "url": "https://www.aidaddy.tech/learn/00-interview-prep/01-question-bank#table-of-contents",
-      "titulo": "Banco de preguntas",
-      "canal": "IA y agentes",
-      "contexto": "AI Daddy: banco de preguntas para entrevistas de AI system design — Un sitio con 130 capítulos gratis sobre RAG, agentes, evals e inferencia a escala, pensado para quienes se preparan para entrevistas de AI system design; trae banco de preguntas y casos de estudio. · compartido por janogonzalez · Banco de preguntas",
-      "tags": [
-        "ia",
-        "aprendizaje",
-        "carrera"
-      ]
-    },
-    {
       "url": "https://builder.aws.com/content/3Mz71kfyWptp9YRBziB7NbzN9kN/como-activar-la-region-aws-de-chile-sa-west-1-en-tu-cuenta",
       "titulo": "Cómo activar la región AWS de Chile (sa-west-1) en tu cuenta",
       "canal": "Desarrollo y frontend",
@@ -181,25 +148,6 @@
         "infra",
         "backend",
         "chile"
-      ]
-    },
-    {
-      "url": "https://vivaldi.com/es/",
-      "titulo": "Navegadores para reemplazar a Arc: Vivaldi, Zen, Helium y Ardía",
-      "canal": "Desarrollo y frontend",
-      "contexto": "Navegadores para reemplazar a Arc: Vivaldi, Zen, Helium y Ardía — Con Arc fuera de juego, el canal armó su lista de reemplazos: Zen y Vivaldi como los más nombrados, Helium (Chromium sin servicios de Google) para quien quiere seguir en la órbita de Chrome, y Ardía —open source, con barra lateral colapsable y vistas di…",
-      "tags": [
-        "herramientas"
-      ]
-    },
-    {
-      "url": "https://ardia.dev/",
-      "titulo": "Ardía",
-      "canal": "Desarrollo y frontend",
-      "contexto": "Navegadores para reemplazar a Arc: Vivaldi, Zen, Helium y Ardía — Con Arc fuera de juego, el canal armó su lista de reemplazos: Zen y Vivaldi como los más nombrados, Helium (Chromium sin servicios de Google) para quien quiere seguir en la órbita de Chrome, y Ardía —open source, con barra lateral colapsable y vistas di…",
-      "tags": [
-        "herramientas",
-        "open-source"
       ]
     },
     {
@@ -243,6 +191,16 @@
       ]
     },
     {
+      "url": "https://www.youtube.com/watch?v=ejeFP2Elz-s",
+      "titulo": "Ado estrena su cover de La Gata Bajo la Lluvia",
+      "canal": "Música",
+      "contexto": "Ado estrena su cover de La Gata Bajo la Lluvia — La cantante japonesa Ado publicó su versión de La Gata Bajo la Lluvia; el video completo salió después del teaser que se compartió en el canal. En el hilo algunos pidieron que estos covers fueran en japonés. · compartido por janogonzalez",
+      "tags": [
+        "musica",
+        "video"
+      ]
+    },
+    {
       "url": "https://facebookresearch.github.io/DeFormer/",
       "titulo": "DeFormer: separa una canción en doce instrumentos en una sola pasada",
       "canal": "Música",
@@ -254,26 +212,13 @@
       ]
     },
     {
-      "url": "https://log.devschile.cl/yes-sure-con-cara-de-psyduck/",
-      "titulo": "Yes, sure (con cara de Psyduck): trabajar en EE.UU. sin dominar el inglés",
+      "url": "https://x.com/Bouazizalex/status/2133172550318371026",
+      "titulo": "Deel lanza un servicio para gestionar despidos internacionales",
       "canal": "Trabajo e industria",
-      "contexto": "Yes, sure (con cara de Psyduck): trabajar en EE.UU. sin dominar el inglés — Un post del Log de devsChile sobre trabajar en una empresa de Estados Unidos sin dominar el inglés: el «yes, sure» que compromete sin entender, el fit cultural, el tono, hablar lento y el spanglish sin culpa. Trae un glosario de supervivencia…",
+      "contexto": "Deel lanza un servicio para gestionar despidos internacionales — Deel anunció un producto para terminaciones de contrato entre países: según su CEO, la empresa ya maneja más de 10.000 despidos al año y ahora los ofrece como servicio. En el canal lo bautizaron layoff as a service. · compartido por ditt0",
       "tags": [
-        "devschile",
-        "carrera",
-        "aprendizaje",
-        "lectura"
-      ]
-    },
-    {
-      "url": "https://gist.github.com/alvaroveliz/8a41d633864c59db4eeb4eee2bbba7a8",
-      "titulo": "La skill en GitHub",
-      "canal": "Trabajo e industria",
-      "contexto": "Yes, sure (con cara de Psyduck): trabajar en EE.UU. sin dominar el inglés — Un post del Log de devsChile sobre trabajar en una empresa de Estados Unidos sin dominar el inglés: el «yes, sure» que compromete sin entender, el fit cultural, el tono, hablar lento y el spanglish sin culpa. Trae un glosario de supervivencia…",
-      "tags": [
-        "ia",
-        "agentes",
-        "herramientas"
+        "noticias",
+        "carrera"
       ]
     },
     {
@@ -284,16 +229,6 @@
       "tags": [
         "chile",
         "finanzas"
-      ]
-    },
-    {
-      "url": "https://tienda.devschile.cl/",
-      "titulo": "Tienda devsChile: envío gratis y stickers de regalo para miembros Gold",
-      "canal": "Comunidad",
-      "contexto": "Tienda devsChile: envío gratis y stickers de regalo para miembros Gold — La tienda de la comunidad ofrece envío gratis en compras desde $10.000 con el código DEVSCHILEJOJOJO, además del 10% de descuento habitual para miembros Gold. Y quien sea o se haga Gold por la tienda en diciembre recibe ocho stickers nerds escrit…",
-      "tags": [
-        "devschile",
-        "compras"
       ]
     },
     {

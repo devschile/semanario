@@ -12,14 +12,6 @@
   },
   "destacados": [
     {
-      "titulo": "Loica: planos, 3D, renders con IA y láminas en el navegador",
-      "url": "https://loica.design/",
-      "descripcion": "Una herramienta para el navegador que dibuja **planos de casas y cocinas**, los muestra en **3D**, genera renders con IA y arma las láminas. En el hilo pidieron feedback a la comunidad y aclararon que habrá **plan free** y que la **beta cerrada** llega a mediados de enero.",
-      "tema": "Diseño y frontend",
-      "por": "dsegoviaolivares",
-      "imagen": "assets-propuesta/loica-thumb.jpg"
-    },
-    {
       "titulo": "PeachSim: simulador de iOS y Android en el navegador",
       "url": "https://x.com/natebirdman/status/2132528755088482614",
       "descripcion": "Un simulador **clean-room de iOS y Android** que corre en el navegador: apps en Swift, Objective-C, React Native y Compose, con UIKit y SwiftUI, a **120 fps** según su autor. En el hilo la decepción fue que pide **cuenta y API key** en vez de llegar y bajar.",
@@ -28,28 +20,28 @@
       "imagen": "assets-propuesta/peachsim-thumb.jpg"
     },
     {
-      "titulo": "Ado estrena su cover de La Gata Bajo la Lluvia",
-      "url": "https://www.youtube.com/watch?v=ejeFP2Elz-s",
-      "descripcion": "La cantante japonesa **Ado** publicó su versión de *La Gata Bajo la Lluvia*; el video completo salió después del teaser que se compartió en el canal. En el hilo algunos pidieron que estos covers fueran en japonés.",
-      "tema": "Música",
-      "por": "janogonzalez",
-      "imagen": "assets-propuesta/ado-thumb.jpg"
-    },
-    {
-      "titulo": "Deel lanza un servicio para gestionar despidos internacionales",
-      "url": "https://x.com/Bouazizalex/status/2133172550318371026",
-      "descripcion": "Deel anunció un producto para **terminaciones de contrato** entre países: según su CEO, la empresa ya maneja más de **10.000 despidos al año** y ahora los ofrece como servicio. En el canal lo bautizaron *layoff as a service*.",
-      "tema": "Trabajo e industria",
-      "por": "ditt0",
-      "imagen": "assets-propuesta/deel-thumb.jpg"
-    },
-    {
       "titulo": "Antigravity ahora funciona con cuentas de Google Workspace",
       "url": "https://x.com/_mohansolo/status/2132978458607411581",
       "descripcion": "**Antigravity**, el entorno de agentes de Google, abre las **cuentas de Google Workspace** sin configurar Google Cloud: con un plan **Gemini Team** o pago por uso los admins habilitan equipos en minutos. En el hilo la duda fue darle la cuenta corporativa y el miedo a que la baneen.",
       "tema": "IA y agentes",
       "por": "hector",
       "imagen": "assets-propuesta/antigravity-thumb.jpg"
+    },
+    {
+      "titulo": "AI Daddy: banco de preguntas para entrevistas de AI system design",
+      "url": "https://www.aidaddy.tech/",
+      "descripcion": "Un sitio con **130 capítulos gratis** sobre RAG, agentes, evals e inferencia a escala, pensado para quienes se preparan para entrevistas de **AI system design**; trae banco de preguntas y casos de estudio.",
+      "tema": "IA y agentes",
+      "por": "janogonzalez",
+      "imagen": "assets-propuesta/aidaddy-thumb.jpg"
+    },
+    {
+      "titulo": "Navegadores para reemplazar a Arc: Vivaldi, Zen, Helium y Ardía",
+      "url": "https://vivaldi.com/es/",
+      "descripcion": "Con **Arc** fuera de juego, el canal armó su lista de reemplazos: **Zen** y **Vivaldi** como los más nombrados, **Helium** (Chromium sin servicios de Google) para quien quiere seguir en la órbita de Chrome, y **Ardía** —open source, con barra lateral colapsable y vistas divididas— como apuesta en desarrollo. **Firefox** también tiene a los suyos.",
+      "tema": "Desarrollo y frontend",
+      "por": "n.i.c.e.",
+      "imagen": "assets-propuesta/vivaldi-thumb.jpg"
     }
   ],
   "proyectos": {
@@ -65,6 +57,15 @@
         "cta": "Conocer Boki →"
       }
     ]
+  },
+  "comunidad": {
+    "etiqueta": "Del blog de la comunidad",
+    "titulo": "Yes, sure (con cara de Psyduck): trabajar en EE.UU. sin dominar el inglés",
+    "url": "https://log.devschile.cl/yes-sure-con-cara-de-psyduck/",
+    "descripcion": "Un post del **Log de devsChile** sobre trabajar en una empresa de Estados Unidos sin dominar el inglés: el **«yes, sure»** que compromete sin entender, el fit cultural, el tono, hablar lento y el **spanglish sin culpa**. Trae un glosario de supervivencia y una **skill para Claude** que corrige tus mensajes en inglés con notas y puntaje.",
+    "cta": "Leer en el Log →",
+    "imagen": "assets-propuesta/yessure-wide.jpg",
+    "por": "alvaroveliz"
   },
   "secciones": [
     {
@@ -103,23 +104,6 @@
           "links": [
             { "texto": "DeepSeek V4.1-Flash-1214", "url": "https://x.com/deepseek_ai/status/2132452693746864478" }
           ]
-        },
-        {
-          "titulo": "Georg port: cierra los servidores locales que dejaron tus agentes",
-          "descripcion": "Los servidores locales que tus agentes dejaron corriendo: una app nativa para macOS de **menos de 2 MB** que lista cada proceso escuchando en un puerto, agrupado por proyecto, e indica **qué tan seguro es cerrarlo**. Firmada y notarizada por Apple, hecha por un miembro de la comunidad.",
-          "por": "jorgeepunan",
-          "links": [
-            { "texto": "Georg port", "url": "https://www.dasgeorg.cc/port/" }
-          ]
-        },
-        {
-          "titulo": "AI Daddy: banco de preguntas para entrevistas de AI system design",
-          "descripcion": "Un sitio con **130 capítulos gratis** sobre RAG, agentes, evals e inferencia a escala, pensado para quienes se preparan para entrevistas de **AI system design**; trae banco de preguntas y casos de estudio.",
-          "por": "janogonzalez",
-          "links": [
-            { "texto": "AI Daddy", "url": "https://www.aidaddy.tech/" },
-            { "texto": "Banco de preguntas", "url": "https://www.aidaddy.tech/learn/00-interview-prep/01-question-bank#table-of-contents" }
-          ]
         }
       ]
     },
@@ -140,15 +124,6 @@
           "por": "joaquin.gamboaf",
           "links": [
             { "texto": "Arco Cloud", "url": "https://arcocloud.app/" }
-          ]
-        },
-        {
-          "titulo": "Navegadores para reemplazar a Arc: Vivaldi, Zen, Helium y Ardía",
-          "descripcion": "Con **Arc** fuera de juego, el canal armó su lista de reemplazos: **Zen** y **Vivaldi** como los más nombrados, **Helium** (Chromium sin servicios de Google) para quien quiere seguir en la órbita de Chrome, y **Ardía** —open source, con barra lateral colapsable y vistas divididas— como apuesta en desarrollo. **Firefox** también tiene a los suyos.",
-          "por": "n.i.c.e.",
-          "links": [
-            { "texto": "Vivaldi", "url": "https://vivaldi.com/es/" },
-            { "texto": "Ardía", "url": "https://ardia.dev/" }
           ]
         }
       ]
@@ -194,6 +169,14 @@
       "tema": "Música",
       "items": [
         {
+          "titulo": "Ado estrena su cover de La Gata Bajo la Lluvia",
+          "descripcion": "La cantante japonesa **Ado** publicó su versión de *La Gata Bajo la Lluvia*; el video completo salió después del teaser que se compartió en el canal. En el hilo algunos pidieron que estos covers fueran en japonés.",
+          "por": "janogonzalez",
+          "links": [
+            { "texto": "Ado en YouTube", "url": "https://www.youtube.com/watch?v=ejeFP2Elz-s" }
+          ]
+        },
+        {
           "titulo": "DeFormer: separa una canción en doce instrumentos en una sola pasada",
           "descripcion": "Un modelo de **Meta Research** que separa una mezcla musical en **doce stems** por familia de instrumentos con una sola pasada, usando atención conjunta tiempo-frecuencia en un espacio latente compartido.",
           "por": "livercake",
@@ -207,12 +190,11 @@
       "tema": "Trabajo e industria",
       "items": [
         {
-          "titulo": "Yes, sure (con cara de Psyduck): trabajar en EE.UU. sin dominar el inglés",
-          "descripcion": "Un post del **Log de devsChile** sobre trabajar en una empresa de Estados Unidos sin dominar el inglés: el **«yes, sure»** que compromete sin entender, el fit cultural, el tono, hablar lento y el **spanglish sin culpa**. Trae un glosario de supervivencia y una **skill para Claude** que corrige tus mensajes en inglés con notas y puntaje.",
-          "por": "alvaroveliz",
+          "titulo": "Deel lanza un servicio para gestionar despidos internacionales",
+          "descripcion": "Deel anunció un producto para **terminaciones de contrato** entre países: según su CEO, la empresa ya maneja más de **10.000 despidos al año** y ahora los ofrece como servicio. En el canal lo bautizaron *layoff as a service*.",
+          "por": "ditt0",
           "links": [
-            { "texto": "Leer el post en el Log", "url": "https://log.devschile.cl/yes-sure-con-cara-de-psyduck/" },
-            { "texto": "La skill en GitHub", "url": "https://gist.github.com/alvaroveliz/8a41d633864c59db4eeb4eee2bbba7a8" }
+            { "texto": "Anuncio de Deel en X", "url": "https://x.com/Bouazizalex/status/2133172550318371026" }
           ]
         },
         {
@@ -221,19 +203,6 @@
           "por": "hector",
           "links": [
             { "texto": "Focuswork: oficina virtual", "url": "https://focuswork.cl/oficina-virtual/#planes" }
-          ]
-        }
-      ]
-    },
-    {
-      "tema": "Comunidad",
-      "items": [
-        {
-          "titulo": "Tienda devsChile: envío gratis y stickers de regalo para miembros Gold",
-          "descripcion": "La tienda de la comunidad ofrece **envío gratis** en compras desde **$10.000** con el código `DEVSCHILEJOJOJO`, además del **10% de descuento** habitual para miembros Gold. Y quien sea o se haga **Gold** por la tienda en diciembre recibe **ocho stickers nerds** escritos a mano, con envío worldwide (incluida la Antártica chilena).",
-          "por": "cvallejosmenares",
-          "links": [
-            { "texto": "Tienda devsChile", "url": "https://tienda.devschile.cl/" }
           ]
         }
       ]
@@ -276,11 +245,11 @@
   "cierre": {
     "texto": "Nos leemos la próxima semana; que los deploys pasen en verde.",
     "proyecto": {
-      "etiqueta": "Proyecto devsChile",
-      "titulo": "ShowCase",
-      "descripcion": "El escaparate de los proyectos de la comunidad: páginas, apps y experimentos hechos acá. Si tienes algo que mostrar, este es el lugar.",
-      "url": "https://showcase.devschile.cl/",
-      "cta": "Ver proyectos →"
+      "etiqueta": "Proyecto destacado de la comunidad",
+      "titulo": "Loica",
+      "descripcion": "Una herramienta para el navegador que dibuja **planos de casas y cocinas**, los muestra en **3D**, genera renders con IA y arma las láminas. En el hilo pidieron feedback a la comunidad y aclararon que habrá **plan free** y que la **beta cerrada** llega a mediados de enero.",
+      "url": "https://loica.design/",
+      "cta": "Conocer Loica →"
     }
   }
 }

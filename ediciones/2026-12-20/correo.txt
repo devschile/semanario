@@ -5,21 +5,24 @@ Entrevistas de AI system design, oficina virtual para pymes y 206 pegas nuevas
 La conversación más larga de la semana fue sobre entrevistas de AI engineering: diseño de sistemas con LLMs —orquestadores como Dify y LangChain, RAG, fine-tuning y evaluación—, la diferencia entre una prueba de concepto y un sistema en producción, y un banco de preguntas de AI Daddy como recurso recomendado. En terreno más cotidiano, un hilo sobre oficina virtual para pymes aclaró dudas sobre la patente municipal, los giros y las deudas retroactivas. En novedades, Google presentó Gemini Helium para cargas de alto volumen, OpenAI mostró Skydive para operar el Mac por voz y texto, y Anthropic abrió Claude Conjectures, un catálogo de conjeturas en biología con hasta 100 millones de dólares en becas.
 
 LO MÁS COMENTADO
-· Loica: planos, 3D, renders con IA y láminas en el navegador — Una herramienta para el navegador que dibuja planos de casas y cocinas, los muestra en 3D, genera renders con IA y arma las láminas. En el hilo pidieron feedback a la comunidad y aclararon que habrá plan free y que la beta cerrada llega a mediados de enero.
-  https://loica.design/
-  compartido por dsegoviaolivares
 · PeachSim: simulador de iOS y Android en el navegador — Un simulador clean-room de iOS y Android que corre en el navegador: apps en Swift, Objective-C, React Native y Compose, con UIKit y SwiftUI, a 120 fps según su autor. En el hilo la decepción fue que pide cuenta y API key en vez de llegar y bajar.
   https://x.com/natebirdman/status/2132528755088482614
   compartido por gmq
-· Ado estrena su cover de La Gata Bajo la Lluvia — La cantante japonesa Ado publicó su versión de *La Gata Bajo la Lluvia*; el video completo salió después del teaser que se compartió en el canal. En el hilo algunos pidieron que estos covers fueran en japonés.
-  https://www.youtube.com/watch?v=ejeFP2Elz-s
-  compartido por janogonzalez
-· Deel lanza un servicio para gestionar despidos internacionales — Deel anunció un producto para terminaciones de contrato entre países: según su CEO, la empresa ya maneja más de 10.000 despidos al año y ahora los ofrece como servicio. En el canal lo bautizaron *layoff as a service*.
-  https://x.com/Bouazizalex/status/2133172550318371026
-  compartido por ditt0
 · Antigravity ahora funciona con cuentas de Google Workspace — Antigravity, el entorno de agentes de Google, abre las cuentas de Google Workspace sin configurar Google Cloud: con un plan Gemini Team o pago por uso los admins habilitan equipos en minutos. En el hilo la duda fue darle la cuenta corporativa y el miedo a que la baneen.
   https://x.com/_mohansolo/status/2132978458607411581
   compartido por hector
+· AI Daddy: banco de preguntas para entrevistas de AI system design — Un sitio con 130 capítulos gratis sobre RAG, agentes, evals e inferencia a escala, pensado para quienes se preparan para entrevistas de AI system design; trae banco de preguntas y casos de estudio.
+  https://www.aidaddy.tech/
+  compartido por janogonzalez
+· Navegadores para reemplazar a Arc: Vivaldi, Zen, Helium y Ardía — Con Arc fuera de juego, el canal armó su lista de reemplazos: Zen y Vivaldi como los más nombrados, Helium (Chromium sin servicios de Google) para quien quiere seguir en la órbita de Chrome, y Ardía —open source, con barra lateral colapsable y vistas divididas— como apuesta en desarrollo. Firefox también tiene a los suyos.
+  https://vivaldi.com/es/
+  compartido por n.i.c.e.
+
+DEL BLOG DE LA COMUNIDAD
+Yes, sure (con cara de Psyduck): trabajar en EE.UU. sin dominar el inglés
+Un post del Log de devsChile sobre trabajar en una empresa de Estados Unidos sin dominar el inglés: el «yes, sure» que compromete sin entender, el fit cultural, el tono, hablar lento y el spanglish sin culpa. Trae un glosario de supervivencia y una skill para Claude que corrige tus mensajes en inglés con notas y puntaje.
+  https://log.devschile.cl/yes-sure-con-cara-de-psyduck/
+  compartido por alvaroveliz
 
 PROYECTOS DE LA COMUNIDAD
 · Boki — Para devs, creadores y freelancers que cobran en dólares: registras el pago y Boki emite tu boleta de honorarios sin tener que entrar al SII. Tus pagos y tus boletas, en un solo lugar.
@@ -41,13 +44,6 @@ IA Y AGENTES
 · DeepSeek V4.1-Flash-1214: más autonomía y llamadas de herramientas en paralelo — DeepSeek actualizó su modelo Flash a la versión 1214: más capacidad de agente, tareas más rápidas y llamadas de herramientas en paralelo, sin cambios en la API. OpenCode anunció el update en su plan Go y en el canal lo encontraron *smart, fast and cheap*.
   DeepSeek V4.1-Flash-1214: https://x.com/deepseek_ai/status/2132452693746864478
   compartido por gmq
-· Georg port: cierra los servidores locales que dejaron tus agentes — Los servidores locales que tus agentes dejaron corriendo: una app nativa para macOS de menos de 2 MB que lista cada proceso escuchando en un puerto, agrupado por proyecto, e indica qué tan seguro es cerrarlo. Firmada y notarizada por Apple, hecha por un miembro de la comunidad.
-  Georg port: https://www.dasgeorg.cc/port/
-  compartido por jorgeepunan
-· AI Daddy: banco de preguntas para entrevistas de AI system design — Un sitio con 130 capítulos gratis sobre RAG, agentes, evals e inferencia a escala, pensado para quienes se preparan para entrevistas de AI system design; trae banco de preguntas y casos de estudio.
-  AI Daddy: https://www.aidaddy.tech/
-  Banco de preguntas: https://www.aidaddy.tech/learn/00-interview-prep/01-question-bank#table-of-contents
-  compartido por janogonzalez
 
 DESARROLLO Y FRONTEND
 · Cómo activar la región AWS de Chile (sa-west-1) en tu cuenta — La región América del Sur (Chile) de AWS viene desactivada por defecto en todas las cuentas: la guía muestra cómo habilitarla en minutos y sin costo, desde la consola o la AWS CLI.
@@ -56,10 +52,6 @@ DESARROLLO Y FRONTEND
 · Arco Cloud: Laravel en AWS Santiago, en tu propia cuenta — Arco Cloud despliega apps de Laravel (y Go) en AWS Lambda, con API Gateway, CloudFront, bases RDS administradas, colas, scheduler, dominios y monitoreo, sin costo ocioso ni markup sobre AWS. Busca testers y tiene dos meses gratis para devs en Chile.
   Arco Cloud: https://arcocloud.app/
   compartido por joaquin.gamboaf
-· Navegadores para reemplazar a Arc: Vivaldi, Zen, Helium y Ardía — Con Arc fuera de juego, el canal armó su lista de reemplazos: Zen y Vivaldi como los más nombrados, Helium (Chromium sin servicios de Google) para quien quiere seguir en la órbita de Chrome, y Ardía —open source, con barra lateral colapsable y vistas divididas— como apuesta en desarrollo. Firefox también tiene a los suyos.
-  Vivaldi: https://vivaldi.com/es/
-  Ardía: https://ardia.dev/
-  compartido por n.i.c.e.
 
 JUEGOS
 · Far Cry 2 VR: el clásico rehecho para realidad virtual — Un trailer del mod VR de Far Cry 2: no es un modo pegado, es un *reimagining* completo del juego con el voiceover y la isla originales. En el canal lo llenaron de hype y recordaron lo mejor y lo peor de la saga.
@@ -76,23 +68,20 @@ JUEGOS
   compartido por livercake
 
 MÚSICA
+· Ado estrena su cover de La Gata Bajo la Lluvia — La cantante japonesa Ado publicó su versión de *La Gata Bajo la Lluvia*; el video completo salió después del teaser que se compartió en el canal. En el hilo algunos pidieron que estos covers fueran en japonés.
+  Ado en YouTube: https://www.youtube.com/watch?v=ejeFP2Elz-s
+  compartido por janogonzalez
 · DeFormer: separa una canción en doce instrumentos en una sola pasada — Un modelo de Meta Research que separa una mezcla musical en doce stems por familia de instrumentos con una sola pasada, usando atención conjunta tiempo-frecuencia en un espacio latente compartido.
   DeFormer: https://facebookresearch.github.io/DeFormer/
   compartido por livercake
 
 TRABAJO E INDUSTRIA
-· Yes, sure (con cara de Psyduck): trabajar en EE.UU. sin dominar el inglés — Un post del Log de devsChile sobre trabajar en una empresa de Estados Unidos sin dominar el inglés: el «yes, sure» que compromete sin entender, el fit cultural, el tono, hablar lento y el spanglish sin culpa. Trae un glosario de supervivencia y una skill para Claude que corrige tus mensajes en inglés con notas y puntaje.
-  Leer el post en el Log: https://log.devschile.cl/yes-sure-con-cara-de-psyduck/
-  La skill en GitHub: https://gist.github.com/alvaroveliz/8a41d633864c59db4eeb4eee2bbba7a8
-  compartido por alvaroveliz
+· Deel lanza un servicio para gestionar despidos internacionales — Deel anunció un producto para terminaciones de contrato entre países: según su CEO, la empresa ya maneja más de 10.000 despidos al año y ahora los ofrece como servicio. En el canal lo bautizaron *layoff as a service*.
+  Anuncio de Deel en X: https://x.com/Bouazizalex/status/2133172550318371026
+  compartido por ditt0
 · Oficina virtual para pymes: patente, giros y deudas retroactivas — En un hilo sobre cómo partir una pyme con oficina virtual quedaron los puntos que conviene mirar: la patente municipal es obligatoria y va por RUT con un giro primario, la deuda puede ser retroactiva desde el inicio de actividades y no todos los giros aceptan domicilio virtual. De recomendación salió Focuswork, la oficina que usa devsChile.
   Focuswork: oficina virtual: https://focuswork.cl/oficina-virtual/#planes
   compartido por hector
-
-COMUNIDAD
-· Tienda devsChile: envío gratis y stickers de regalo para miembros Gold — La tienda de la comunidad ofrece envío gratis en compras desde $10.000 con el código DEVSCHILEJOJOJO, además del 10% de descuento habitual para miembros Gold. Y quien sea o se haga Gold por la tienda en diciembre recibe ocho stickers nerds escritos a mano, con envío worldwide (incluida la Antártica chilena).
-  Tienda devsChile: https://tienda.devschile.cl/
-  compartido por cvallejosmenares
 
 También sonaron — lo que quedó dando vueltas
 · Claude Academy, los cursos gratis de Anthropic
@@ -118,6 +107,6 @@ La semana cerró con 206 pegas nuevas publicadas en pegas.devschile.cl: 47 decla
 
 Nos leemos la próxima semana; que los deploys pasen en verde.
 
-Proyecto devsChile: ShowCase
-El escaparate de los proyectos de la comunidad: páginas, apps y experimentos hechos acá. Si tienes algo que mostrar, este es el lugar.
-  https://showcase.devschile.cl/
+Proyecto destacado de la comunidad: Loica
+Una herramienta para el navegador que dibuja planos de casas y cocinas, los muestra en 3D, genera renders con IA y arma las láminas. En el hilo pidieron feedback a la comunidad y aclararon que habrá plan free y que la beta cerrada llega a mediados de enero.
+  https://loica.design/
