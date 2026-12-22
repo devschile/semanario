@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { mkdtemp, mkdir, cp, readFile, rm } from 'node:fs/promises';
+import { mkdtemp, mkdir, cp, readFile, writeFile, rm } from 'node:fs/promises';
 import { execFile } from 'node:child_process';
 import { promisify } from 'node:util';
 import os from 'node:os';
@@ -51,6 +51,33 @@ test('generar_propuesta: atribuye con «por usuario» y no en «También sonaron
   for (const seccion of datos.secciones) assert.ok(html.includes(seccion.tema), `falta el tema ${seccion.tema}`);
   const hrefs = [...html.matchAll(/href="(https?:\/\/[^"]+)"/g)].map(m => m[1]);
   assert.ok(hrefs.length >= 30, `esperaba al menos 30 links, hay ${hrefs.length}`);
+
+  await rm(raiz, { recursive: true, force: true });
+});
+
+test('generar_propuesta: la invitación de proyectos se renderiza como link solo si existe', async () => {
+  const raiz = await mkdtemp(path.join(os.tmpdir(), 'propuesta-invite-'));
+  const fecha = '2026-12-20';
+  const destino = path.join(raiz, 'ediciones', fecha);
+  await mkdir(destino, { recursive: true });
+  await cp(path.join(raizRepo, 'template-propuesta.html'), path.join(raiz, 'template-propuesta.html'));
+  await cp(path.join(raizRepo, 'ediciones', fecha, 'propuesta.json'), path.join(destino, 'propuesta.json'));
+
+  const generar = () => correr(process.execPath, [path.join(raizRepo, 'scripts', 'generar_propuesta.mjs'), fecha], {
+    env: { ...process.env, SEMANARIO_ROOT: raiz, ASSETS_BASE: '' },
+  });
+
+  await generar();
+  let html = await readFile(path.join(destino, 'propuesta.html'), 'utf8');
+  assert.ok(html.includes('Déjalo como issue en GitHub'), 'falta el texto de invitación');
+  assert.ok(html.includes('href="https://github.com/devschile/semanario/issues/new"'), 'falta el link a los issues');
+
+  const datos = JSON.parse(await readFile(path.join(destino, 'propuesta.json'), 'utf8'));
+  delete datos.proyectos.invite;
+  await writeFile(path.join(destino, 'propuesta.json'), JSON.stringify(datos));
+  await generar();
+  html = await readFile(path.join(destino, 'propuesta.html'), 'utf8');
+  assert.ok(!html.includes('Déjalo como issue en GitHub'), 'sin invite no debe aparecer la invitación');
 
   await rm(raiz, { recursive: true, force: true });
 });
